@@ -19,3 +19,5 @@ This repository contains the official documentation for **CryptoLance** — a de
 - **Email:** contactMyPlatform@proton.me
 - **GitHub:** [goldman0020](https://github.com/goldman0020)
 - **LinkedIn:** [Ali Kaharkaboodi](https://www.linkedin.com/in/ali-kaharkaboodi-4411444a)
+
+* [phase-2-testing-guide.md](https://github.com/goldman0020/cryptolance-paper/blob/main/phase-2-testing-guide.md) — Public Testing Guide for Phase 2.
