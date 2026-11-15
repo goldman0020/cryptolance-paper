@@ -13,6 +13,8 @@ This repository contains the official documentation for **CryptoLance** — a de
 
 - **[phase-1-testing-guide.md](phase-1-testing-guide.md)** — Phase 1 public testing guide for CryptoLance.
 
+-  [phase-2-testing-guide.md](https://github.com/goldman0020/cryptolance-paper/blob/main/phase-2-testing-guide.md) — Public Testing Guide for Phase 2.
+
 ## Contact
 
 - **Founder:** Ali Kaharkaboodi
@@ -20,4 +22,3 @@ This repository contains the official documentation for **CryptoLance** — a de
 - **GitHub:** [goldman0020](https://github.com/goldman0020)
 - **LinkedIn:** [Ali Kaharkaboodi](https://www.linkedin.com/in/ali-kaharkaboodi-4411444a)
 
-* [phase-2-testing-guide.md](https://github.com/goldman0020/cryptolance-paper/blob/main/phase-2-testing-guide.md) — Public Testing Guide for Phase 2.
