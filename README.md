@@ -22,3 +22,4 @@ This repository contains the official documentation for **CryptoLance** — a de
 - **GitHub:** [goldman0020](https://github.com/goldman0020)
 - **LinkedIn:** [Ali Kaharkaboodi](https://www.linkedin.com/in/ali-kaharkaboodi-4411444a)
 
+* [CryptoLance-Mainnet-Proposal.md](CryptoLance-Mainnet-Proposal.md) — Initial funding requirements, fee economics, and financial participation.
