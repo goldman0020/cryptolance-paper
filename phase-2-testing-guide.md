@@ -1,77 +1,108 @@
-CryptoLance — Phase 2 Public Testing Guide
+CryptoCoPact — Phase 2 Historical Testing Guide
 
-Welcome to CryptoLance!
+Historical Documentation
 
-This short guide will help you set up your wallet and get started with the public testing phase.
+This document preserves the public testing guide for Phase 2 of the platform previously known as CryptoLance, now operating under the CryptoCoPact brand.
 
-Platform:
-https://cryptolance-0ftl.onrender.com
+CryptoCoPact is the continuation of the same platform under a new brand and domain:
 
-1. Install TronLink Global Wallet
+https://cryptocopact.com
 
-CryptoLance uses the TRON blockchain for wallet interactions.
+This document is retained for historical and development reference. It is not an active testing guide, and the original Phase 2 environment is no longer available.
 
-You need a TronLink Global wallet to participate in the testing process.
+1. About Phase 2
 
-- Android: "Download TronLink Global from Google Play" (https://play.google.com/store/apps/details?id=com.tronlink.global)
-- Official Website: "TronLink Global" (https://www.tronlink.app/)
+Phase 2 was a subsequent public testing stage in the development of CryptoCoPact.
 
-Create a new wallet specifically for testing. Keep your recovery phrase and private keys safe. Never share them with anyone.
+Building on the initial platform implementation, this phase provided a more developed environment for exploring employer and freelancer workflows, wallet connectivity, and project-related interactions.
 
-2. Switch to the Shasta Testnet
+The testing process helped evaluate the platform's usability and the integration of its components.
 
-After installing TronLink Global:
+2. Original Testing Environment
 
-1. Open your wallet.
-2. Find the network selection menu.
-3. Select Shasta Testnet instead of Mainnet.
+The original Phase 2 testing environment was hosted at:
 
-Make sure Shasta is selected before connecting to CryptoLance.
+"https://cryptolance-0ftl.onrender.com"
 
-3. Get Free Test TRX
+This environment is no longer active and should not be used for current testing.
 
-You need some test TRX for blockchain transactions.
+Phase 2 used the TRON Shasta Testnet for its blockchain-related interactions.
 
-1. Open the "Shasta Faucet" (https://shasta.tronex.io/join/getJoinPage).
-2. Copy your TronLink wallet address.
-3. Paste the address into the faucet.
-4. Complete the verification and request test TRX.
+The original guide included instructions for installing TronLink, switching to Shasta, obtaining test TRX, and connecting a wallet to the platform.
 
-Once the request is successful, your test TRX will appear in your Shasta wallet.
+These instructions are preserved here as historical information, not as current setup requirements.
 
-These tokens are free and have no real monetary value.
+3. Areas Covered During Phase 2
 
-4. Connect to CryptoLance
+The Phase 2 testing guide introduced participants to several areas of the platform.
 
-Open the CryptoLance website:
+Employer Experience
 
-https://cryptolance-0ftl.onrender.com
+- Registering as an employer.
+- Completing an employer profile.
+- Publishing project advertisements.
+- Reviewing project-related activity.
+- Communicating with freelancers.
+- Exploring the employer dashboard.
 
-- On mobile, open the website through the TronLink Global DApp Browser.
-- On desktop, open it in a browser with the TronLink extension installed, if supported.
+Freelancer Experience
 
-Connect your wallet and follow the on-screen instructions.
+- Registering as a freelancer.
+- Completing a freelancer profile.
+- Browsing available projects.
+- Applying for project opportunities.
+- Communicating with employers.
+- Exploring the freelancer dashboard.
 
-5. Start Exploring!
+Wallet and Blockchain Interaction
 
-You can now:
+- Connecting a TRON wallet.
+- Using the Shasta Testnet.
+- Obtaining test TRX.
+- Reviewing wallet connection and transaction requests.
+- Exploring blockchain-related payment workflows.
 
-- Register as an employer or freelancer.
-- Complete your profile.
-- Create projects and browse available opportunities.
-- Apply for projects and communicate with employers.
-- Explore agreements, wallet interactions, and payment workflows.
+4. Payment Workflow Testing
 
-You can experience both sides of the marketplace by participating as an employer and as a freelancer.
+During the broader Phase 2 development and testing process, financial workflows were also explored.
 
-No real money is required for public testing.
+Testing activities included fund-freezing and release scenarios using test assets.
 
-Need Help?
+These activities contributed to the development and validation of the platform's payment architecture.
 
-If you have any questions, encounter difficulties, or need assistance getting started, feel free to contact us:
+The scope of Phase 2 should be understood in its historical context. It should not be interpreted as evidence that the current production system has completed independent security auditing or Mainnet validation.
 
-Email: ContactMyPlatform@proton.me
+5. Lessons and Continued Development
 
-We welcome your participation and feedback.
+Phase 2 provided further opportunities to identify technical issues, improve user experience, and refine the interaction between platform components.
 
-Thank you for exploring CryptoLance!
+The experience gained during this stage contributed to subsequent development work, including:
+
+- Further backend and frontend integration.
+- Improvements to wallet interactions.
+- Refinement of project and agreement workflows.
+- Development of smart-contract-based payment operations.
+- Additional testing of fund freezing, release, and dispute-related procedures.
+
+The platform subsequently progressed through Phase 3 and is now moving toward Phase 4.
+
+6. Current Development Status
+
+CryptoCoPact has completed three successive public testnet development and testing phases.
+
+Phase 4 is currently under development and includes a significantly redesigned user interface.
+
+The Phase 3 public testing environment is expected to be taken offline as the project moves forward. Phase 4 is intended to provide a new public testing opportunity for approximately one month following its release.
+
+For current project information and future testing announcements, please refer to the official resources below.
+
+7. Current Project Information
+
+- Website: https://cryptocopact.com
+- GitHub repository: https://github.com/goldman0020/cryptolance-paper
+- Contact: ContactMyPlatform@proton.me
+
+CryptoCoPact
+Work Without Borders. Connect Without Limits.
+
+Formerly CryptoLance — the same platform continuing its development under a new brand and domain.
