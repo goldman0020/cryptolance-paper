@@ -1,104 +1,103 @@
-Beyond Smart Contracts: Who Controls the Money in a Borderless Labor Market?
+CryptoCoPact — Reputation and Rating System
 
-Why the choice of stablecoin matters for CryptoCoPact
+1. Overview
 
-A smart contract can automate an agreement, hold funds in escrow, enforce predefined conditions, and distribute payments according to the terms accepted by the parties.
+Reputation is an important part of the trust framework of CryptoCoPact, a work and payment platform operating on the TRON network.
 
-But automation raises a fundamental question: Who controls the money when the digital asset used to settle an agreement remains subject to the authority of its issuer?
+The rating system is designed to provide participants with reputation signals based on activity within the platform rather than relying on manually submitted ratings.
 
-For CryptoCoPact, this is not a secondary technical consideration. It goes directly to the purpose for which the platform is being built.
+Its purpose is to help employers and freelancers make more informed decisions when considering potential working relationships.
 
-Why Blockchain in the First Place?
+2. Automatic Rating Model
 
-CryptoCoPact is being developed as a cross-border, project-based labor platform on the TRON blockchain. Its goal is to help employers and independent workers establish agreements and settle payments across geographic boundaries, without unnecessary dependence on conventional financial intermediaries.
+CryptoCoPact uses an automated rating model.
 
-Traditional banking systems and fiat payment channels can impose geographic, institutional, and access-related restrictions on international transactions. Blockchain-based infrastructure offers an alternative by allowing users to interact through digital wallets and smart contracts.
+Ratings are generated through platform logic rather than through a conventional review form in which users manually assign or modify stars.
 
-The underlying principle is straightforward: if people are to cooperate across borders with fewer barriers, the infrastructure they use should minimize unnecessary dependence on centralized control.
+This approach is intended to maintain consistency and reduce opportunities for arbitrary rating manipulation.
 
-However, choosing blockchain does not automatically achieve that goal. The degree of independence also depends on the digital asset used for payment.
+The rating system is integrated with the platform's operational workflows. Its behavior depends on the relevant platform activity and the applicable system rules.
 
-When the Smart Contract Is Independent, but the Asset Is Not
+3. Employer and Freelancer Ratings
 
-USDT, issued by Tether, illustrates this distinction.
+The current platform distinguishes between employer and freelancer reputation.
 
-Tether's published terms grant it powers to restrict access to USDT, including blacklisting addresses and, in specified circumstances, freezing or confiscating assets. The USDT contract on TRON also includes a mechanism to destroy funds held at blacklisted addresses.
+Employer ratings
 
-These are significant powers. They mean that the ability to transfer USDT can be affected by decisions made at the issuer level, independently of the rules governing a particular work agreement.
+Employer ratings are displayed alongside the employer's published project advertisements.
 
-Consider a legitimate transaction between an employer and a freelancer. Both parties may follow the platform's rules, and the smart contract may operate exactly as designed. Yet if a relevant address becomes subject to restrictions, the movement or availability of the USDT held there may be affected.
+This allows freelancers to consider the employer's reputation when evaluating available work opportunities.
 
-The consequences are not limited to large balances. Even a small payment earned through legitimate work can matter to the person who depends on it.
+Freelancer ratings
 
-There is also a practical problem: users may not know that their own address has been blacklisted. They may not know whether a wallet they are about to transact with is already blacklisted, and they cannot know with certainty whether an address may be blacklisted in the future.
+Freelancer ratings are visible to employers after a freelancer initiates contact by sending a message.
 
-A public blockchain may allow an address to be checked against a known blacklist at a particular moment. But that check cannot guarantee its future status. CryptoCoPact is designed to facilitate agreements and automate payments, not to act as an investigator or an authority responsible for deciding which wallets an issuer considers suspicious. Nor can the platform predict future decisions by the issuer.
+This approach keeps freelancer reputation information within the relevant employer–freelancer interaction rather than presenting it as a public advertising feature.
 
-This is not simply a question of whether a user should be more careful. It is a structural limitation: the status of an address under the issuer's rules is separate from the legitimacy of a work agreement and from the automated logic of the platform.
+At the current stage, freelancers do not publish their own advertisements on the platform.
 
-Why This Matters More in Cross-Border Work
+4. Automated Processing
 
-In a domestic financial system, users may have established channels for contacting institutions, challenging decisions, or seeking remedies. In a cross-border labor market, the parties may live in different countries, operate under different legal systems, and have very different practical access to those mechanisms.
+The rating system is designed to operate through platform-controlled logic rather than manual star submissions.
 
-Cross-border activity does not exist outside the law. However, identifying the applicable law, determining where a dispute can be pursued, and obtaining an effective remedy may become complicated when the relevant parties and entities are spread across jurisdictions.
+Its integration with the platform requires attention to several areas:
 
-The practical ability to challenge a restriction may therefore be much less straightforward than transferring a token across a blockchain.
+- Recognition of relevant platform activity.
+- Consistency of rating updates.
+- Prevention of unintended duplicate processing.
+- Correct handling of different project and contract states.
+- Consistency between stored rating information and its presentation in the interface.
 
-For a platform intended to make international cooperation more accessible, this matters. Users should not have to assume that a successfully executed smart contract guarantees unrestricted access to the asset used for settlement.
+These requirements are particularly important because reputation information must remain consistent with the broader workflow of the platform.
 
-The deeper issue is the relationship between the platform's principles and the asset on which its payment system depends. If blockchain is chosen partly to reduce reliance on centralized financial control, relying on a digital asset whose issuer retains significant direct control over its transferability may undermine part of that objective.
+5. Relationship with Smart Contracts
 
-Why USDD Is Relevant
+CryptoCoPact uses smart contracts to handle defined financial operations, including fund freezing, release and contract-based execution following applicable dispute outcomes.
 
-USDD takes a different stated approach.
+The reputation system is a separate platform component.
 
-Its official documentation describes the newer design as decentralized and states that no centralized authority can directly freeze USDD held in a user's self-custodial wallet.
+A distinction must therefore be maintained between financial execution by smart contracts, platform-level processing of activity, and any human involvement required in dispute assessment.
 
-This distinction is meaningful for CryptoCoPact. Tether's published framework provides for issuer-level restrictions on USDT, whereas USDD's stated design aims to prevent direct centralized freezing of self-custodied tokens.
+A reputation rating should not be interpreted as an independent security audit, a guarantee of future performance, or proof that every aspect of a user's conduct has been verified on-chain.
 
-For a borderless labor market, these are materially different approaches to control over users' funds. They should not be treated as equivalent simply because both assets are stablecoins operating within the TRON ecosystem.
+6. Visual Representation
 
-Replacing dependence on centralized banking with dependence on a centrally controlled digital asset would undermine part of the very purpose for which blockchain infrastructure was chosen.
+The platform uses a star-based visual representation to communicate reputation.
 
-The choice of settlement asset should therefore reflect not only familiarity and convenience, but also the kind of control its design gives an issuer over users' funds.
+The current design distinguishes positive and negative reputation indicators through different star colors:
 
-USDD's stated approach makes it a relevant candidate for CryptoCoPact to consider. The question is how to align the platform's settlement mechanism more closely with its founding principle of reducing unnecessary dependence on centralized control.
+- Golden stars represent positive reputation.
+- Blue stars represent negative reputation.
 
-Three Possible Paths to Mainnet
+The purpose is to make reputation information understandable without requiring users to interpret the underlying technical processes.
 
-CryptoCoPact's current USDT implementation has been developed and tested on the TRON testnet. Before deploying the production version to mainnet, a decision must be made about the settlement asset and the architecture to be launched.
+7. Testing and Validation
 
-There are three practical options.
+The rating system has been developed and tested as part of the broader platform implementation.
 
-1. Launch the mainnet version using USDT
+Testing has focused on its integration with platform workflows and on maintaining consistency when relevant activities and project states change.
 
-This would preserve the current implementation and provide continuity between the testnet and mainnet versions. It would also mean accepting the issuer-level restrictions associated with USDT as part of the platform's operating environment.
+As CryptoCoPact progresses through its testnet development stages, broader testing remains important.
 
-2. Migrate the mainnet version to USDD
+Additional validation under varied usage conditions will help identify edge cases and improve reliability before mainnet deployment.
 
-This would bring the settlement asset more closely into line with CryptoCoPact's goal of reducing dependence on centralized control over users' funds, reflecting USDD's stated approach to direct asset freezing.
+8. Role in the CryptoCoPact Ecosystem
 
-An initial technical review suggests that migrating CryptoCoPact to USDD may require only a small number of code changes because both assets operate within the TRON ecosystem. However, a preliminary review cannot establish the full scope of the work. Compatibility issues and integration problems may emerge during implementation and testing, and the migration would need its own validation before deployment.
+Reputation is intended to complement the platform's work and payment infrastructure.
 
-3. Launch two independent versions
+Employers need useful signals when considering freelancers, while freelancers also benefit from being able to assess the reputation of employers before entering into an agreement.
 
-CryptoCoPact could maintain a USDT version and develop a separate USDD version. Each would have its own frontend, backend, database, and smart contracts, with a shared entry page allowing users to choose between them.
+Combined with wallet-based participation, mutual agreement, smart-contract-based fund handling and dispute procedures, the rating system contributes to a more structured environment for professional collaboration.
 
-This would offer users a choice of settlement asset and allow the community to express its preferences. It would also require additional development, maintenance, security testing, and attention to the distribution of users and liquidity between the two versions.
+It does not replace due diligence, contractual obligations or dispute procedures. Instead, it provides an additional source of information to support decisions made by platform participants.
 
-The current testnet work can continue while these options are evaluated. But the mainnet decision cannot be postponed indefinitely: one of these paths must be selected for the production launch.
+9. Current Development Status
 
-Choosing an Asset That Serves the Purpose
+The reputation and rating functionality is part of the existing CryptoCoPact platform and has undergone development and testing during its testnet stages.
 
-The choice of a settlement asset is not merely an implementation detail. It affects the extent to which users' funds may remain subject to external control, even when the platform's own contracts operate as intended.
+CryptoCoPact is continuing its development toward Phase 4 and subsequent mainnet preparation.
 
-CryptoCoPact was conceived to reduce barriers to cross-border work and make agreements more accessible to people who may not have reliable access to conventional financial services. Its payment infrastructure should be evaluated in light of that purpose.
-
-The question is not simply which stablecoin is more familiar or widely used. It is whether the settlement mechanism is consistent with the principles behind the platform.
-
-If we are building infrastructure for work without borders, how should we choose the money through which that work is settled?
-
-That question must inform CryptoCoPact's mainnet architecture. The choice should reflect the platform's underlying purpose: enabling direct participation, reducing unnecessary dependence on centralized financial control, and giving people greater autonomy in how they cooperate and transact across borders.
+Further testing and refinement will remain part of that process. The current implementation should not be represented as independently audited or as having completed production-level validation.
 
 ---
 
