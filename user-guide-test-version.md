@@ -1,561 +1,469 @@
-CryptoLance — Complete User Guide for the Test Version
+CryptoCoPact — Complete User Guide for Test Versions
 
-Test website: https://cryptolance001.bonto.run
-Blockchain network: TRON Shasta Testnet
-Wallet: TronLink
-Test payment token: Mock USDT Tron (mUSDT)
+Introduction
 
-Welcome to CryptoLance! This guide explains how to prepare your wallet, access the platform, register as an employer or freelancer, participate in projects, and follow the platform's smart-contract workflow.
+CryptoCoPact, formerly known as CryptoLance, is the continuation of the same blockchain-based work and payment platform under a new brand and domain.
 
-CryptoLance is an experimental platform for global project-based work. It connects employers with freelancers for remote digital work and agreed local services. Its intended workflow uses smart contracts to manage project funds and support automated payment and arbitration processes.
+Website: https://cryptocopact.com
 
-Important: This is an experimental test version. Use test-network assets only. Some blockchain operations may remain unavailable or incomplete while the test environment is being configured. Test tokens have no monetary value and are not real USDT.
+This guide provides an overview of the platform's intended user workflows, wallet preparation, project participation, payment procedures, and dispute handling.
 
-Part 1 — Prepare Your Wallet
+Important: This document covers the platform's test-version workflows. Previous testing environments are no longer the current public testing destination. Do not use an old testing URL or historical contract address unless it is explicitly confirmed in an official current testing announcement.
+
+The platform is under continued development. Its interface and certain operational details may change between testing phases.
+
+Part 1 — Understanding the Platform
+
+CryptoCoPact connects employers with freelancers, skilled workers, and service providers through two main areas:
+
+1. Digital Freelancing
+
+For remote digital projects and professional services, including development, design, writing, research, and other online work.
+
+2. Physical and On-site Work
+
+For tasks and services that require work at a physical location or direct interaction.
+
+CryptoCoPact is not simply a conventional job board. It combines project advertisements, applications, communication, mutual agreement, and blockchain-supported payment operations.
+
+Part 2 — Preparing Your TRON Wallet
+
+CryptoCoPact uses the TRON network for its blockchain-related payment operations.
+
+A compatible TRON wallet, such as TronLink, is required for relevant wallet interactions.
 
 Step 1: Install or Open TronLink
 
-CryptoLance requires a compatible TRON wallet for its blockchain-related features.
+Official website:
 
-You can use either:
+https://www.tronlink.org/
 
-Mobile: Open the website inside the TronLink app's DApp browser.
+You can use a compatible mobile wallet or a browser extension.
 
-Desktop or laptop: Open the website in a browser with the TronLink extension installed.
+Step 2: Select the Correct Network
 
-Official website: https://www.tronlink.org/
+For test-version participation, use the test network specified in the official testing announcement.
 
-If you already have TronLink, open your wallet and make sure you can access your account.
+Do not assume that a previous testnet configuration remains valid for a newer testing phase.
 
-Never share your wallet recovery phrase or private key with anyone, including CryptoLance.
+Step 3: Obtain Test TRX
 
-Step 2: Select Shasta Testnet
+Test TRX may be required for network resources and transaction fees when your wallet submits blockchain transactions.
 
-CryptoLance's test environment uses the Shasta Testnet, not TRON Mainnet.
+Use only the official faucet associated with the test network specified in the current testing instructions.
 
-Open TronLink and select Shasta Testnet. Make sure you are using the same wallet account when connecting to CryptoLance.
+Test TRX has no monetary value and cannot be used as real TRX on Mainnet.
 
-Do not use real USDT or send real funds to test the platform.
+Wallet Security
 
-Step 3: Get Free Test TRX — Required
+- Never share your recovery phrase or private key.
+- Never enter your recovery phrase into the platform.
+- Verify transaction details before signing.
+- Use only the network and contract addresses confirmed in official testing instructions.
+- Never send real funds to an old test contract.
 
-Test TRX is used for network resources and transaction fees when a blockchain operation requires the connected wallet to submit a transaction.
+Part 3 — Understanding Test Payment Tokens
 
-Open the official Shasta Testnet Faucet:
+Test versions may use a mock stablecoin rather than real USDT.
 
-https://shasta.tronex.io/join/getJoinPage
+A mock token is intended only for testing smart-contract interactions and payment workflows.
 
-Open TronLink and copy your TRON wallet address.
+It has no monetary value and is not interchangeable with real USDT.
 
-Paste the address into the Faucet's account-address field.
+The token name, contract address, network, and availability must be taken from the official instructions for the specific testing phase.
 
-Complete any verification required by the Faucet and submit your request.
+Do not rely on token addresses copied from older testing guides.
 
-Wait for the Faucet to confirm the request.
+Part 4 — Accessing the Platform
 
-Open TronLink and check your TRX balance.
+Use the official CryptoCoPact website and the testing URL announced for the relevant phase.
 
-The Faucet currently advertises 2,000 test TRX. The amount and availability may change.
+Website:
 
-The test TRX should become visible in your wallet after the transfer is confirmed.
+https://cryptocopact.com
 
-CryptoLance's About Site recommends keeping approximately 5 TRX available for transactions that require the user's wallet to pay network fees. The Faucet's test TRX is intended to help you cover these test-network costs.
+When a public testing environment is announced:
 
-Important: Test TRX has no monetary value and cannot be used as real TRX on Mainnet.
+1. Open the designated testing website.
+2. Connect your compatible TRON wallet when requested.
+3. Confirm that the correct network and wallet account are selected.
+4. Follow the registration instructions.
+5. Review the platform's displayed notices and requirements.
 
-Part 2 — Understand the mUSDT Test Token
+Never enter your wallet recovery phrase or private key into the website.
 
-CryptoLance uses a separate test token for its payment workflow. This token is called Mock USDT Tron (mUSDT).
+Part 5 — Registration and User Profiles
 
-It is not real USDT.
+CryptoCoPact supports two principal user roles:
 
-Test-token details
+- Employer
+- Freelancer
 
-Token name: Mock USDT Tron
-
-Symbol: mUSDT
-
-Network: Shasta Testnet
-
-Decimals: 6
-
-Contract address:
-
-TYKL2ygo33Mrr3mn5uYtDjgf84KvQ355LK
-
-Is adding mUSDT to TronLink required?
-
-Manually adding mUSDT to your wallet is optional.
-
-CryptoLance can check the token balance associated with your connected wallet address through the token contract. Adding the token to TronLink is mainly useful if you want to see the token and its balance in the wallet's asset list.
-
-CryptoLance's test environment has an automatic minting flow. If the detected mUSDT balance is below the configured threshold, a mint request may appear. If you approve the request and the transaction succeeds, the test tokens are added to your wallet address.
-
-Adding the token to TronLink does not itself create a balance.
-
-Optional: Add mUSDT to TronLink on a Mobile Phone
-
-Open the TronLink app.
-
-Select Shasta Testnet.
-
-On the home screen, tap the + button to access My Assets.
-
-Look for Add Custom Token.
-
-Enter the contract address:
-
-TYKL2ygo33Mrr3mn5uYtDjgf84KvQ355LK
-
-Follow the app's prompts to add the token, if supported by your version.
-
-Confirm the token details when displayed.
-
-The token should be identified as Mock USDT Tron (mUSDT), with 6 decimals.
-
-TronLink's menus may vary by version. If the custom-token option is unavailable, you can continue to CryptoLance without manually adding the token.
-
-Optional: Add mUSDT to the TronLink Desktop Extension
-
-Open the browser where the TronLink extension is installed.
-
-Unlock TronLink and select Shasta Testnet.
-
-Open the extension's token or asset-management section.
-
-If custom-token importing is available, select it.
-
-Enter the same contract address:
-
-TYKL2ygo33Mrr3mn5uYtDjgf84KvQ355LK
-
-Follow the extension's prompts to add the token, if supported.
-
-The desktop extension's interface may differ from the mobile app. If you cannot find a custom-token option, you can still proceed to CryptoLance and use its wallet integration.
-
-Security reminder: Always verify the contract address. Do not substitute the address of real USDT or another test token.
-
-Part 3 — Open CryptoLance and Connect Your Wallet
-
-Mobile users
-
-Open the TronLink app.
-
-Select Shasta Testnet.
-
-Open TronLink's DApp browser.
-
-Navigate to:
-
-https://cryptolance001.bonto.run
-
-Connect your wallet when prompted.
-
-Confirm that the correct wallet account and test network are selected.
-
-Desktop and laptop users
-
-Open the browser with the TronLink extension installed.
-
-Unlock TronLink.
-
-Select Shasta Testnet.
-
-Open:
-
-https://cryptolance001.bonto.run
-
-Connect your wallet when prompted.
-
-Use the wallet connection requested by the site. Never enter your recovery phrase or private key into the website.
-
-If the website cannot connect, check that the extension is unlocked, the correct account is selected, and the site is opened in the same browser where TronLink is installed.
-
-Part 4 — Register and Set Up Your Profile
+Depending on the available registration options, participants can register for either role or explore both roles using the applicable account arrangements.
 
 Step 1: Create an Account
 
-Open the CryptoLance website.
+Select Sign Up and provide the requested registration information.
 
-Select Sign Up.
+Complete the required fields and provide a TRON wallet address that you control.
 
-Enter the requested information, including your name, email, username, and password.
-
-Select your role: Employer or Freelancer.
-
-Enter your TRON wallet address as requested.
-
-Submit the registration form.
-
-Use a wallet address you control and can reconnect to through TronLink.
-
-Step 2: Log In and Complete Your Profile
+Step 2: Complete Your Profile
 
 After registration:
 
-Log in to CryptoLance.
+- Log in to your account.
+- Open your profile.
+- Complete the requested information.
+- Review your details.
+- Access your role-specific dashboard.
 
-Open your profile from the navigation menu.
+A clear profile helps other participants understand your professional background and suitability for potential projects.
 
-Complete the required profile fields.
+Part 6 — How Employers Use CryptoCoPact
 
-Review your information.
+Step 1: Publish a Project Advertisement
 
-Select Go to Dashboard to access the workspace for your role.
+Employers can publish project advertisements describing the work they want completed.
 
-Your profile helps other users understand your skills and professional background.
+Depending on the project, relevant information may include:
 
-Step 3: Open Your Dashboard
+- Project title.
+- Description and requirements.
+- Expected delivery.
+- Price or agreed compensation.
+- Deadline.
+- Category.
+- Location requirements, where applicable.
 
-The dashboard is your main workspace.
+Review the advertisement carefully before publishing.
 
-Depending on your role, it provides access to project management, smart-contract information, messages, payment approvals, and dispute-resolution features.
+Step 2: Review Applications
 
-Read the alerts and instructions displayed by the platform at each stage. Some actions require participation by both parties.
+Freelancers and workers can review available advertisements and express interest.
 
-Part 5 — How Employers Use CryptoLance
+Employers can communicate with interested participants and evaluate their profiles and relevant information.
 
-Step 1: Publish a Project
+Step 3: Select a Freelancer or Worker
 
-From the employer dashboard, create an advertisement for your project.
+After reviewing the applications and discussing the requirements, the employer can select a suitable participant.
 
-Enter the requested information, such as:
+The project proceeds only after the required mutual confirmations and agreement steps have been completed.
 
-Project title
+Step 4: Review Financial Requirements
 
-Description and requirements
+Before the agreement proceeds to the funding stage, the employer must have sufficient funds for the amounts required by the platform.
 
-Delivery time
+The employer's financial requirements include:
 
-Price
+- The agreed project value.
+- A 5% employer platform fee.
+- The applicable dispute fee or reserve.
+- Any required network resources for wallet-submitted transactions.
 
-Deadline
+Always review the amounts displayed by the platform before approving a transaction.
 
-Category
+Step 5: Fund the Agreement
 
-Location preference, where applicable
+Follow the dashboard instructions and approve the required wallet transactions.
 
-Review the terms carefully before publishing.
+The smart contract handles the applicable fund-freezing process after the required conditions and confirmations are satisfied.
 
-Your advertisement will appear in the project section, where freelancers can review available opportunities.
+Wait for the platform to confirm the relevant transaction and agreement status.
 
-Step 2: Review Freelancers
+Step 6: Review the Completed Work
 
-Freelancers can express interest and communicate with you through the platform.
+When the freelancer or worker submits the agreed work, review it against the project requirements.
 
-Review their profiles and relevant information before selecting a freelancer.
+If the work is satisfactory, follow the platform's normal approval and payment-release workflow.
 
-Once you select and confirm a freelancer, the freelancer has 72 hours to confirm the project through their dashboard.
+The applicable financial operations are governed by the smart-contract rules.
 
-If the freelancer does not complete the required confirmation within that period, the project is automatically treated as rejected and cancelled. You will need to create and publish the project again if you still want to proceed.
+Part 7 — How Freelancers and Workers Use CryptoCoPact
 
-Keep a copy of your project description and terms so you can republish them if necessary.
+Step 1: Explore Available Opportunities
 
-Step 3: Confirm the Required Funding
+Browse the published project advertisements.
 
-Before a project can proceed, the employer must have sufficient funds for the required contract amounts.
+Review:
 
-According to the platform's current rules, the employer's required amounts include:
+- Project description.
+- Required skills.
+- Compensation.
+- Deadline.
+- Delivery expectations.
+- Location requirements, where applicable.
 
-The project contract value
+Only express interest in work that you understand and are prepared to undertake.
 
-The 5% platform commission
+Step 2: Contact the Employer
 
-The applicable dispute fee or arbitration reserve
+Use the platform's communication functionality to ask questions and clarify the project requirements.
 
-Sufficient TRX for any network fees paid directly by the wallet
+Make sure you understand the expected deliverables and financial terms before accepting an agreement.
 
-The platform checks the required balance. If funds are insufficient, the process may pause and an automated notice may appear.
+Step 3: Receive and Confirm a Selection
 
-Review the amounts displayed by CryptoLance before proceeding.
+If an employer selects you, review the project information and follow the confirmation instructions displayed in your dashboard.
 
-Step 4: Complete the Funding and Approval Process
+Do not proceed until you understand the terms and have completed the required confirmation steps.
 
-Follow the instructions in the dashboard and wallet pop-ups.
+Step 4: Review Your Financial Requirements
 
-Some stages require you to grant permissions or approve blockchain transactions. The freelancer must also complete the required steps.
+The current platform fee model includes:
 
-When the platform asks you to sign or approve a transaction, verify the request and follow the instructions. Do not repeatedly submit actions while a previous transaction is still processing.
+- A 5% freelancer platform fee.
+- A 5% performance deposit based on the agreed project value.
+- The applicable dispute fee or reserve.
+- Any required network resources for wallet-submitted transactions.
 
-Wait for the dashboard to display the relevant status before moving forward.
+The performance deposit is handled according to the applicable contract rules and is returned in accordance with the normal successful-completion process.
 
-Step 5: Review the Delivered Work
+Always review the actual amounts displayed by the platform.
 
-After the freelancer submits the work, review the deliverables against the agreed project terms.
+Step 5: Complete the Required Approvals
 
-Use the platform's payment-approval workflow when the work is complete and ready for approval.
+Follow the dashboard instructions and approve the relevant wallet transactions.
 
-Payments and fund distributions are governed by the applicable smart-contract rules. Manual refunds are not available through the normal project workflow.
+The employer must also complete the required funding and approval steps.
 
-Part 6 — How Freelancers Use CryptoLance
+Wait until the platform confirms the agreement's activation and funding status.
 
-Step 1: Find a Project
+Step 6: Perform and Submit the Work
 
-Open the project page and review available advertisements.
-
-Choose a project that matches your skills and availability.
-
-Review the description, price, deadline, delivery requirements, and other terms before contacting the employer.
-
-You can communicate with the employer through the platform.
-
-Step 2: Confirm a Selected Project Within 72 Hours
-
-When an employer selects you and confirms the project, the project will appear in the Smart Contract section of your dashboard.
-
-You have 72 hours to confirm whether you want to accept the project.
-
-If you do not complete the required confirmation in time, the project is automatically treated as rejected and cancelled. The platform also records a negative rating consequence under its current rules.
-
-Do not accept a project unless you understand the requirements and can meet the agreed terms.
-
-Step 3: Understand the Required Amounts
-
-Before the project can be activated, the freelancer must have sufficient funds for the amounts required by the platform.
-
-The current rules require:
-
-A 5% performance security deposit based on the contract value
-
-A 5% platform commission
-
-The applicable dispute fee or arbitration reserve
-
-Sufficient TRX for network fees paid directly by the wallet
-
-The performance deposit is intended to demonstrate commitment to the project. Under the normal successful-completion workflow, the applicable project payment is released and the deposit is returned according to the contract rules.
-
-Check the required amounts displayed by CryptoLance before proceeding.
-
-Step 4: Approve One Project at a Time
-
-You may see multiple project offers from the same employer in your Smart Contract section.
-
-Although you can approve several offers consecutively, CryptoLance recommends approving one project at a time.
-
-After approving a project:
-
-Open the accordion menu on the left side of your dashboard.
-
-Use the platform's Refresh option to continue the permission process.
-
-Follow the messages shown by CryptoLance.
-
-Allow the employer time to complete their required permissions.
-
-Wait for the project's funding status to be resolved before proceeding to another project from the same employer.
-
-Subsequent projects may remain queued until the preceding project's status has been resolved.
-
-Step 5: Allow the Contract to Be Activated
-
-After the required confirmations and permissions have been completed, the project should progress to the funding and activation stage.
-
-Follow the dashboard messages and wait for the status to update.
-
-Once the project is active, carry out the agreed work and submit the deliverables through the appropriate workflow.
+Complete the agreed work and submit the deliverables through the applicable platform workflow.
 
 After successful delivery and employer approval, payment and deposit handling follow the applicable smart-contract rules.
 
-Part 7 — Important Wallet and Transaction Instructions
+Part 8 — Understanding the Payment Workflow
 
-These instructions apply to both employers and freelancers.
+CryptoCoPact uses smart contracts to support the financial stages of an agreement.
 
-Wait After Every Blockchain Action
+The general workflow is:
 
-Whenever you click a button that initiates a blockchain interaction, allow up to three minutes for the operation to complete.
+1. The employer publishes a project.
+2. A freelancer or worker applies.
+3. The employer selects a participant.
+4. Both parties confirm the agreement.
+5. The required funds and deposits are provided.
+6. The smart contract freezes the applicable funds.
+7. The work is performed.
+8. The agreed payment is released following the applicable approval process.
 
-After your final confirmation, if a transaction has been submitted:
+This structure is intended to make financial commitments clearer and reduce uncertainty between the parties.
 
-Do not press other action buttons.
+The smart contract executes defined financial operations. It does not independently assess the quality of work or replace human judgment in resolving disagreements.
 
-Do not refresh the browser page.
+Part 9 — Dispute Resolution
 
-Do not leave the website.
+Disagreements can arise even when both parties have entered an agreement in good faith.
 
-Do not log out.
+CryptoCoPact includes a dispute procedure to provide a structured way to handle such situations.
 
-Wait for the page to update or for a confirmation message.
+Step 1: Initiate a Dispute
 
-This waiting period gives the platform time to communicate with the smart contract and retrieve the result.
+If a disagreement cannot be resolved through direct communication, either party may initiate the applicable dispute procedure through the platform.
 
-A wallet approval or authorization may itself be an on-chain transaction and may require network resources.
+Step 2: Provide Relevant Evidence
 
-Use the Platform's Refresh Option
+Participants should provide clear and relevant information supporting their position.
 
-When CryptoLance instructs you to refresh the dashboard, use the Refresh option in the accordion menu on the left side of the platform.
+This may include:
 
-Do not confuse this with refreshing the entire browser page.
+- Project-related messages.
+- Agreed requirements.
+- Submitted work.
+- Supporting documents.
+- Other relevant evidence.
 
-The platform's Refresh option is intended to help the dashboard retrieve updated information and continue the workflow.
+Step 3: Review and Decision
 
-If a Project's Status Looks Incorrect
+The dispute is handled through the platform's applicable resolution procedure.
 
-A network interruption or delayed response can sometimes cause the dashboard to display a status that does not yet reflect the actual smart-contract state.
+Human assessment and decision-making may be involved in reviewing the circumstances and evidence.
 
-If a project appears cancelled during the funding process:
+The smart contract is responsible for executing the applicable financial outcome under the contract rules after the required decision and authorization conditions are satisfied.
 
-Do not immediately repeat the original transaction or attempt another action.
+Step 4: Financial Settlement
 
-Use the dashboard's Refresh option to retrieve the latest status.
+Following the applicable dispute outcome, the smart contract processes the relevant fund distribution.
 
-Allow two to three minutes between refresh attempts.
+Participants should review their dashboard and wallet transaction history to verify the result.
 
-If necessary, repeat the process up to three times while waiting for updated information.
+A dashboard notification alone should not be treated as proof of a completed blockchain transaction when the transaction status remains uncertain.
 
-If the project was genuinely cancelled because a required signature, permission, or sufficient balance was missing, the cancellation cannot be reversed through the normal workflow. The employer must republish the project if they wish to proceed.
+Part 10 — Fees and Financial Rules
 
-If the status remains unclear, stop and report the issue rather than repeatedly submitting transactions.
+The current platform fee model is:
 
-Part 8 — Messages and Communication
+Participant| Platform Fee
+Employer| 5%
+Freelancer| 5%
+Combined platform fees| 10%
 
-CryptoLance provides inbox and communication features for employers and freelancers.
-
-Use these features to:
-
-Clarify project requirements.
-
-Discuss progress and deliverables.
-
-Communicate about delays or disagreements.
-
-Keep relevant project discussions available for review.
-
-Check your dashboard and inbox regularly, especially when a project requires your confirmation or another action.
-
-Platform messages are not protected by end-to-end encryption. Do not share private keys, recovery phrases, or unnecessary sensitive information through project communications.
-
-If a dispute is referred to arbitration, the assigned arbitrator may access relevant project communications, records, and evidence needed to assess the dispute.
-
-Part 9 — Dispute Resolution and Arbitration
-
-CryptoLance supports an arbitration workflow when a project disagreement is referred for a decision.
-
-Step 1: Refer the Project to Arbitration
-
-If either party refers the project to arbitration through their dashboard, both parties will be able to see the referral in their respective dashboards.
-
-Check your inbox to identify the arbitrator assigned automatically by the platform.
-
-Step 2: Submit Evidence
-
-Open the arbitration panel available in your dashboard.
-
-Submit any supporting evidence you want the arbitrator to consider. The current dispute interface supports attachments such as PDF, DOC, DOCX, TXT, JPG, and PNG files, subject to the displayed file-size limit.
-
-Provide a clear explanation of your position and include relevant evidence.
-
-Step 3: Communicate Before the Ruling
-
-Both parties may continue communicating before the arbitrator issues a decision.
-
-If you reach a mutual agreement, both parties can submit the agreed terms through their respective arbitration panels. The arbitrator can then issue a ruling based on that agreement.
-
-Step 4: Understand the Financial Outcome
-
-After the arbitrator issues a ruling, the smart contract distributes the relevant funds according to the applicable decision and contract rules.
-
-The arbitration fee is handled automatically under the contract rules, even if the parties reach an agreement after referral.
-
-Do not assume that a manual refund is available. Review the contract's applicable outcome and wait for the platform to display the resulting status.
-
-Part 10 — Fees and Funds: Important Information
-
-CryptoLance's current About Site describes the following fee structure.
-
-Platform Commission
-
-The current platform commission is 5% of the contract value.
+The freelancer also provides a 5% performance deposit based on the project value.
 
 Dispute Fee Structure
 
-The current published schedule is:
+The published dispute fee schedule is:
 
-Projects under $500: $10
+Project Value| Dispute Fee
+Under $500| $10
+$501–$10,000| 8%
+$10,001–$50,000| 6%
+$50,001–$100,000| 4%
+Above $100,000| 2%
 
-$501–$10,000: 8%
+The applicable amounts and rules should always be checked against the current platform information before entering an agreement.
 
-$10,001–$50,000: 6%
+Important Financial Notes
 
-$50,001–$100,000: 4%
+- The employer's project funds are handled through the applicable smart-contract workflow.
+- The freelancer's performance deposit is subject to the contract rules.
+- Dispute reserves are handled according to the applicable dispute outcome and fee rules.
+- Normal project completion and dispute settlement are different financial processes.
+- Manual refunds are not a substitute for the platform's defined contract procedures.
 
-Above $100,000: 2%
+Part 11 — Wallet Transactions and Synchronization
 
-Check the amounts shown by the platform before starting a project. The published schedule and the amounts calculated for a particular project should be reviewed carefully, especially for small test projects.
+Blockchain operations and platform status updates may not always appear simultaneously.
 
-Refund and Arbitration Rules
+For a safer testing experience:
 
-Under the current published rules:
+Wait for Transaction Confirmation
 
-If no dispute occurs, the applicable dispute reserve is refunded according to the contract rules.
+After initiating a blockchain operation:
 
-The freelancer's performance deposit is returned according to the normal successful-completion rules.
+- Follow the wallet confirmation process.
+- Avoid repeatedly submitting the same action.
+- Allow the transaction to complete.
+- Wait for the dashboard to display the updated status.
 
-If arbitration is required, 50% of the total dispute fees is collected as the arbitration service fee.
+If the Status Appears Incorrect
 
-The final distribution depends on the arbitrator's ruling and the applicable contract rules.
+Network interruptions or delayed responses may cause a dashboard to display an outdated status.
 
-The blockchain transaction history and the smart-contract state determine the on-chain outcome. A dashboard message alone should not be treated as proof of a completed transaction if its status is still uncertain.
+If this happens:
 
-Part 11 — Frequently Asked Questions
+1. Do not immediately repeat the original transaction.
+2. Follow the platform's available refresh or synchronization instructions.
+3. Check the transaction status on the relevant blockchain explorer when appropriate.
+4. Allow the platform time to retrieve the latest information.
+5. Report the issue if the status remains inconsistent.
 
-Do I need real USDT to test CryptoLance?
+Do not assume that a transaction failed merely because the interface has not updated immediately.
 
-No. This test environment uses a mock token for testing. Do not send real USDT or other real funds to test the platform.
+Part 12 — Communication and Privacy
 
-Do I have to add mUSDT manually to TronLink?
+The platform provides communication features to support interaction between employers and freelancers.
 
-No. Manual addition is optional. It is useful if you want to see the test token in your wallet's asset list. CryptoLance's balance check and minting flow are separate from manually displaying the token.
+Use these features to:
+
+- Clarify project requirements.
+- Discuss delivery expectations.
+- Communicate about progress.
+- Address delays.
+- Resolve misunderstandings where possible.
+
+Keep relevant project discussions available for reference.
+
+Do not share private keys, wallet recovery phrases, passwords, or unnecessary sensitive information through platform messages.
+
+Participants should also understand the platform's published privacy and data-handling policies.
+
+Part 13 — Reputation and Ratings
+
+CryptoCoPact includes a rating system designed to provide reputation information.
+
+The current system uses automated rating logic rather than conventional manual star submissions.
+
+Employer ratings are displayed alongside employer advertisements.
+
+Freelancer ratings become visible to employers after the freelancer initiates contact by sending a message.
+
+The rating system is intended to provide additional information when participants evaluate potential working relationships.
+
+It does not replace due diligence or guarantee future performance.
+
+Part 14 — Frequently Asked Questions
+
+Do I need real USDT to participate in test versions?
+
+No. Test versions use test-network assets and mock tokens where applicable. Never send real funds to an old testing environment.
+
+Do I need a TRON wallet?
+
+Yes, a compatible wallet is required for relevant blockchain-related operations.
 
 Why do I need test TRX?
 
-Test TRX is needed for network resources and fees when a transaction must be submitted by your wallet. Use the Shasta Faucet to obtain test TRX.
+Test TRX is used for network resources and transaction fees when your wallet must submit blockchain transactions.
 
-Why did CryptoLance ask me to approve a transaction?
+Does the platform use its own cryptocurrency?
 
-Some workflow steps require wallet authorization or a blockchain transaction. Review each request carefully and approve only the action you intended to initiate.
+No. CryptoCoPact does not have a proprietary platform token. Its current testnet payment implementation uses a mock USDT token on the TRON test network.
 
-Why is the process waiting?
+Are project funds handled directly by the platform operator?
 
-Blockchain interactions and platform status updates can take time. Wait up to three minutes after a submitted action. Follow the platform's instructions and use its dashboard Refresh option when requested.
+The defined financial workflow uses smart contracts to freeze and distribute funds according to the applicable contract rules.
 
-What happens if a freelancer does not confirm within 72 hours?
+Does the smart contract independently decide disputes?
 
-The project is automatically treated as rejected and cancelled. The employer must publish it again if they still want to proceed.
+No. Human assessment may be involved in reviewing evidence and reaching a decision. The smart contract executes the applicable financial outcome.
 
-What if the project is referred to arbitration?
+Are payments guaranteed under all circumstances?
 
-Both parties can see the referral, identify the assigned arbitrator through their inbox, and submit relevant evidence through the arbitration panel.
+No. Smart-contract execution does not eliminate network, wallet, asset-issuer, or other external risks.
 
-Can a completed blockchain transaction be manually refunded?
+Can I manually reverse a completed blockchain transaction?
 
-The normal CryptoLance workflow does not support manual refunds. Fund distribution follows the applicable smart-contract rules and project outcome.
+Blockchain transactions are generally irreversible. Financial outcomes follow the applicable smart-contract rules rather than an ordinary manual refund process.
 
-Part 12 — Test Safely and Report Problems Clearly
+Is CryptoCoPact already deployed on Mainnet?
 
-CryptoLance is currently being tested on Shasta Testnet. Please remember:
+No. Mainnet deployment remains part of the future development and preparation process.
 
-Use only test-network assets.
+Part 15 — Current Development and Testing Status
 
-Never share your wallet recovery phrase or private key.
+CryptoCoPact has progressed through three successive public testnet development and testing phases.
 
-Verify the network and contract address before approving a transaction.
+Phase 3 was the latest public testing environment before the transition to Phase 4.
 
-Wait for transaction results instead of repeatedly submitting actions.
+Phase 4 is under development and includes a significantly redesigned user interface and further platform improvements.
 
-Follow the dashboard's instructions and keep an eye on your inbox.
+Following its release, Phase 4 is intended to be available for approximately one month of public testing.
 
-If something appears stuck or inconsistent, record the project status, the action you took, and any displayed message before reporting the issue.
+The previous testing environments should not be treated as current access points.
 
-When reporting a problem, include the relevant steps and the visible error or status message. Never include your private key or recovery phrase.
+The transition to Mainnet will require further technical validation, infrastructure preparation, and network-resource planning.
 
-Thank you for taking the time to explore and test CryptoLance.
+Part 16 — Reporting Issues and Contributing Feedback
 
-Your feedback can help improve the experience for employers and freelancers worldwide.
+Community testing and constructive feedback are valuable to the continued development of CryptoCoPact.
 
-CryptoLance Test Website: https://cryptolance001.bonto.run
+When reporting an issue, include:
 
-Shasta Testnet Faucet: https://shasta.tronex.io/join/getJoinPage
+- The user role involved.
+- The general steps taken.
+- The action that produced the issue.
+- The visible error or status message.
+- The relevant transaction identifier, where applicable.
+- The network being used.
 
-Mock USDT Tron (mUSDT) Contract Address: TYKL2ygo33Mrr3mn5uYtDjgf84KvQ355LK
+Never include your private key or recovery phrase in a report.
 
+Feedback from both employers and freelancers helps identify usability problems and improve the platform's workflows.
+
+Final Note
+
+CryptoCoPact is continuing the development of the platform formerly known as CryptoLance under a new brand and domain.
+
+Its objective remains to make cross-border work agreements and payments more accessible through wallet-based participation and smart-contract-supported financial operations.
+
+Thank you to everyone who has participated in testing, provided feedback, and contributed to the platform's development.
+
+CryptoCoPact
+Work Without Borders. Connect Without Limits.
+
+Website: https://cryptocopact.com
+GitHub: https://github.com/goldman0020/cryptolance-paper
+Contact: ContactMyPlatform@proton.me
