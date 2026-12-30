@@ -1,124 +1,155 @@
-CryptoLance Technical Architecture
+CryptoCoPact — Technical Architecture
 
-Overview
+Formerly CryptoLance
 
-CryptoLance is a decentralized project-based work and payment platform built on the TRON network.
+Technical Architecture Document | December 2026
 
-Its core financial infrastructure combines:
+1. Overview
 
-- TRON smart contracts
-- TRC20 USDT
-- wallet-based cryptographic authorization
-- smart-contract escrow
-- programmable project states
-- automated settlement
-- dispute handling
-- on-chain platform accounting
+CryptoCoPact is a blockchain-based work and payment platform built on the TRON network.
 
-The purpose of this architecture is to allow project payments to be governed by programmable blockchain rules rather than relying entirely on an off-chain payment intermediary.
+The platform connects employers with freelancers, skilled workers, and service providers through two primary areas:
 
-The smart contract is responsible for enforcing the financial lifecycle of a project.
+- Digital freelancing and remote professional services.
+- Physical and on-site work.
 
----
+Its financial infrastructure combines:
 
-Architecture at a Glance
+- TRON smart contracts.
+- TRC20 USDT.
+- Wallet-based cryptographic authorization.
+- Smart-contract escrow.
+- Programmable project states.
+- Contract-controlled settlement.
+- Dispute handling.
+- On-chain financial accounting.
 
-                    ┌─────────────────────┐
-                    │      Client         │
-                    │   TRON Wallet       │
-                    └──────────┬──────────┘
-                               │
-                         Authorization
-                               │
-                               ▼
-                    ┌─────────────────────┐
-                    │  CryptoLance       │
-                    │  Smart Contract     │
-                    └──────────┬──────────┘
-                               │
-                    ┌──────────┴──────────┐
-                    │                     │
-                    ▼                     ▼
-             TRC20 USDT Escrow      Project State
-                    │                     │
-                    │                     │
-                    └──────────┬──────────┘
-                               │
-                     ┌─────────┴─────────┐
-                     │                   │
-                     ▼                   ▼
-               Normal Release        Dispute
-                     │                   │
-                     │                   ▼
-                     │            Resolution Rules
-                     │                   │
-                     └─────────┬─────────┘
-                               ▼
-                       Final Settlement
+The architecture is designed to make the financial lifecycle of a project subject to predefined smart-contract rules rather than relying entirely on an off-chain payment intermediary.
 
----
+The smart contract is responsible for enforcing the financial conditions and settlement transitions associated with a project.
 
-1. Smart Contract Layer
+CryptoCoPact is the continuation of the platform previously developed under the CryptoLance name.
 
-The core financial logic is implemented in a Solidity smart contract deployed for execution on TRON.
+2. Architecture at a Glance
+
+The platform separates user interaction, application coordination, wallet authorization, and blockchain execution.
+
+              ┌────────────────────────┐
+              │        Employer        │
+              │         Worker         │
+              └───────────┬────────────┘
+                          │
+                          ▼
+              ┌────────────────────────┐
+              │   CryptoCoPact Web     │
+              │      Application       │
+              └───────────┬────────────┘
+                          │
+                          ▼
+              ┌────────────────────────┐
+              │     Backend Layer      │
+              │ Application Operations │
+              └───────────┬────────────┘
+                          │
+                          ▼
+              ┌────────────────────────┐
+              │     TRON Wallet        │
+              │  User Authorization    │
+              └───────────┬────────────┘
+                          │
+                          ▼
+              ┌────────────────────────┐
+              │ CryptoCoPact Smart     │
+              │       Contract         │
+              └───────────┬────────────┘
+                          │
+                ┌─────────┴─────────┐
+                │                   │
+                ▼                   ▼
+          TRC20 USDT            Project State
+             Escrow             Management
+                │                   │
+                └─────────┬─────────┘
+                          │
+                 ┌────────┴────────┐
+                 │                 │
+                 ▼                 ▼
+           Normal Release       Dispute
+                 │                 │
+                 │                 ▼
+                 │          Resolution Process
+                 │                 │
+                 └────────┬────────┘
+                          ▼
+                  Final Settlement
+
+The frontend and backend coordinate application operations, while the smart contract governs the financial operations assigned to it.
+
+3. Smart Contract Layer
+
+The core financial logic is implemented in a Solidity smart contract designed for execution on TRON.
 
 The contract maintains the state of individual projects through structured on-chain records.
 
-Each project contains information including:
+Project information includes:
 
-- project identifier
-- client address
-- freelancer address
-- project amount
-- client and freelancer fees
-- freelancer performance deposit
-- dispute fees
-- escrow status
-- completion status
-- dispute status
-- dispute resolution information
+- Project identifier.
+- Employer address.
+- Freelancer address.
+- Project amount.
+- Employer and freelancer fees.
+- Freelancer performance deposit.
+- Applicable dispute fees.
+- Escrow status.
+- Completion status.
+- Dispute status.
+- Dispute resolution information.
 
-The contract therefore functions as both the escrow layer and the programmable settlement layer.
+The contract functions as the escrow and programmable settlement layer.
 
----
+Its purpose is to enforce the financial rules associated with each project and prevent incompatible state transitions.
 
-2. Wallet-Based Authorization
+4. Wallet-Based Authorization
 
-CryptoLance uses cryptographic signatures to obtain participant authorization.
+CryptoCoPact uses cryptographic signatures to obtain participant authorization.
 
-Before funds are frozen, the relevant project parameters are assembled into a deterministic message.
+Before funds are frozen, the relevant project parameters are assembled into an authorization message.
 
-The message includes the critical project information required to bind the authorization to the specific project, including:
+The message includes critical project information, such as:
 
-- project ID
-- client
-- freelancer
-- project amount
-- platform fees
-- freelancer deposit
-- dispute fee
+- Project ID.
+- Employer address.
+- Freelancer address.
+- Project amount.
+- Platform fees.
+- Freelancer performance deposit.
+- Applicable dispute fee.
 
-The resulting message is hashed and signed by the relevant wallet.
+The authorization data is hashed and signed by the relevant wallets.
 
 The smart contract subsequently verifies the signatures against the expected participant addresses.
 
-This creates a cryptographic link between:
+The authorization relationship is:
 
-Wallet
-   ↓
-Signature
-   ↓
 Project Parameters
-   ↓
-Smart Contract Validation
+        ↓
+Authorization Message
+        ↓
+Hashing
+        ↓
+Wallet Signature
+        ↓
+Smart Contract Verification
+        ↓
+Authorized Project Operation
 
-The contract therefore does not rely solely on an off-chain statement that a participant approved the project.
+This creates a cryptographic relationship between participant approval and the specific project parameters being authorized.
 
----
+The contract does not rely exclusively on an off-chain statement that a participant approved the project.
 
-3. Signature Verification
+5. Signature Verification
 
-The current implementation uses Solidity's "ecrecover" mechanism for signature verification.
+The documented implementation uses Solidity's "ecrecover" mechanism for signature verification.
 
 The contract receives the signed message and signature data and recovers the signing address.
 
@@ -128,151 +159,150 @@ Conceptually:
 
 Signed Project Data
         ↓
-     Hashing
+Hashing
         ↓
-TRON signed-message format
+TRON Signed-Message Format
         ↓
-   ECDSA Signature
+ECDSA Signature
         ↓
-    ecrecover()
+ecrecover()
         ↓
 Recovered Address
         ↓
-Compare with expected signer
+Expected Signer Comparison
 
-This verification occurs inside the smart contract.
+This verification is performed inside the smart contract.
 
----
+The wallet authorization mechanism is intended to ensure that the required participant approvals are cryptographically associated with the relevant project data.
 
-4. Escrow Initialization
+6. Escrow Initialization
 
-The escrow lifecycle begins with "freezeFunds()".
+The escrow lifecycle begins with the "freezeFunds()" operation.
 
 Before accepting the operation, the contract validates the project and authorization state.
 
-The process includes:
+The documented validation process includes:
 
 1. Checking that the project has not already been frozen.
-2. Validating the participant addresses.
+2. Validating participant addresses.
 3. Validating the project amount.
-4. Calculating the applicable platform fees.
+4. Calculating applicable platform fees.
 5. Reconstructing the authorization message.
-6. Verifying the client signature.
+6. Verifying the employer signature.
 7. Verifying the freelancer signature.
-8. Checking the required USDT balances.
-9. Checking the required token allowances.
+8. Checking required USDT balances.
+9. Checking required token allowances.
 10. Executing the required TRC20 transfers.
 11. Recording the project state on-chain.
 
 The funds are transferred into the smart contract through TRC20 "transferFrom()" operations.
 
-This is the point at which the project moves from an agreed state into an actual blockchain-controlled escrow state.
+This is the point at which the project moves from an agreed state into a blockchain-controlled escrow state.
 
----
+7. TRC20 USDT Settlement
 
-5. TRC20 USDT Settlement
+CryptoCoPact uses TRC20 USDT as its settlement asset.
 
-CryptoLance uses TRC20 USDT as the settlement asset.
-
-The smart contract interacts with the token through the standard ERC20-compatible interface implemented for TRC20 tokens.
+The smart contract interacts with the token through the standard ERC20-compatible interface implemented by TRC20 tokens.
 
 The contract performs operations including:
 
-- balance verification
-- allowance verification
-- "transferFrom()"
-- "transfer()"
+- Balance verification.
+- Allowance verification.
+- "transferFrom()".
+- "transfer()".
 
-The system therefore does not require a proprietary settlement token for the core project lifecycle.
+The platform does not require a proprietary settlement token for its core project lifecycle.
 
 The escrowed value remains represented by TRC20 USDT throughout the settlement process.
 
----
+8. Project State Machine
 
-6. Project State Machine
-
-The contract maintains explicit state for each project.
+The smart contract maintains explicit state information for each project.
 
 A simplified representation is:
 
-                 ┌─────────────┐
-                 │   Created   │
-                 └──────┬──────┘
-                        │
-                        ▼
-                 ┌─────────────┐
-                 │    Frozen   │
-                 └──────┬──────┘
-                        │
-              ┌─────────┴─────────┐
-              │                   │
-              ▼                   ▼
-       Normal Release          Dispute
-              │                   │
-              │                   ▼
-              │             Resolution
-              │                   │
-              └─────────┬─────────┘
-                        ▼
-                 ┌─────────────┐
-                 │  Completed  │
-                 └─────────────┘
+             ┌─────────────┐
+             │   Created   │
+             └──────┬──────┘
+                    │
+                    ▼
+             ┌─────────────┐
+             │    Frozen   │
+             └──────┬──────┘
+                    │
+          ┌─────────┴─────────┐
+          │                   │
+          ▼                   ▼
+    Normal Release          Dispute
+          │                   │
+          │                   ▼
+          │              Resolution
+          │                   │
+          └─────────┬─────────┘
+                    ▼
+             ┌─────────────┐
+             │  Completed  │
+             └─────────────┘
 
 State checks prevent incompatible operations from being executed.
 
-For example, a normal release cannot proceed while an active dispute exists, and a completed project cannot be completed again.
+For example:
 
----
+- A normal release cannot proceed while an active dispute exists.
+- A completed project cannot be completed again.
+- An already frozen project cannot be frozen a second time through the same lifecycle.
+- Dispute settlement follows its separate contractual path.
 
-7. Normal Release
+These restrictions help maintain consistency across financial operations.
+
+9. Normal Payment Release
 
 For a project without an active dispute, "releaseFunds()" performs the normal settlement process.
 
 The contract calculates the applicable amounts for:
 
-- freelancer payment
-- returned dispute fees
-- platform revenue
+- Freelancer payment.
+- Returned dispute fees, where applicable.
+- Platform revenue.
 
 The project is marked as completed and the relevant TRC20 transfers are executed.
 
-The settlement is therefore calculated and performed by the contract rather than requiring a separate off-chain payment calculation.
+The settlement amounts are calculated and distributed by the contract according to its defined rules rather than relying exclusively on an external payment calculation.
 
----
+10. Dispute Initiation
 
-8. Dispute Initiation
+CryptoCoPact includes a dedicated dispute state.
 
-CryptoLance also implements a dedicated dispute state.
+The "initiateDispute()" operation first verifies that:
 
-"initiateDispute()" first verifies that:
+- The project has frozen funds.
+- The project has not been completed.
+- A dispute has not already been initiated.
 
-- the project has frozen funds
-- the project has not been completed
-- a dispute has not already been initiated
-
-The contract reconstructs the project authorization data and verifies the participant signatures.
+The contract reconstructs the project authorization data and verifies the relevant participant signatures.
 
 At least one authorized participant must approve the dispute action.
 
 Once accepted, the project is marked as having an active dispute.
 
-The normal release path is then blocked.
+The normal payment release path is then blocked.
 
----
+This separates disputed projects from projects proceeding through normal completion and settlement.
 
-9. Dispute Resolution
+11. Dispute Resolution
 
 After a dispute has been initiated, the contract provides a separate settlement path through "releaseFundsAfterDispute()".
 
-The resolution contains:
+The resolution data contains:
 
-- ruling type
-- client percentage
-- freelancer percentage
+- Ruling type.
+- Employer percentage.
+- Freelancer percentage.
 
 The contract verifies that:
 
-Client Percentage + Freelancer Percentage = 100%
+Employer Percentage + Freelancer Percentage = 100%
 
 It then calculates the distributable amount according to the predefined project rules.
 
@@ -280,7 +310,7 @@ The resulting amounts are transferred to the appropriate parties.
 
 The resolution is also recorded as part of the project's on-chain state.
 
-This creates an auditable relationship between:
+The relationship is:
 
 Project
    ↓
@@ -288,11 +318,15 @@ Dispute
    ↓
 Resolution
    ↓
-Distribution
+Financial Distribution
+   ↓
+Final Settlement
 
----
+The contract enforces the financial consequences of the submitted resolution data.
 
-10. Platform Fee Accounting
+The assessment of real-world evidence and the human decision-making involved in resolving a dispute remain distinct from the smart contract's execution of the resulting settlement.
+
+12. Platform Fee Accounting
 
 Platform fees are calculated by the smart contract.
 
@@ -302,86 +336,88 @@ When a project is settled, the applicable platform revenue is added to the platf
 
 The contract also contains an automatic withdrawal mechanism based on a configured threshold.
 
-This allows the platform's settlement accounting to remain connected to the same contract that executes project payments.
+This connects platform settlement accounting to the same contract responsible for project payment operations.
 
----
-
-11. Reentrancy Protection
+13. Reentrancy Protection
 
 State-changing financial operations are protected by a reentrancy guard.
 
 The contract maintains an execution status and prevents a protected function from being entered again before the previous execution has completed.
 
-The guard is applied to the main financial operations, including:
+The documented protection applies to the main financial operations, including:
 
-- escrow initialization
-- dispute initiation
-- normal release
-- dispute settlement
-- platform withdrawal
+- Escrow initialization.
+- Dispute initiation.
+- Normal release.
+- Dispute settlement.
+- Platform withdrawal.
 
-This provides an additional protection layer around the contract's token-transfer operations and state transitions.
+This provides an additional protection layer around token-transfer operations and project state transitions.
 
----
-
-12. Ownership and Administrative Control
+14. Ownership and Administrative Control
 
 The contract contains an ownership mechanism for administrative operations.
 
 The owner is used for functions such as:
 
-- executing platform-level operations
-- updating the platform fee within the configured limits
-- withdrawing platform balances
-- transferring contract ownership
+- Executing platform-level operations.
+- Updating the platform fee within configured limits.
+- Withdrawing platform balances.
+- Transferring contract ownership.
+
+Administrative authority and participant authorization are separate concepts within the contract.
 
 The financial lifecycle of individual projects remains governed by the contract's state checks and validation logic.
 
-Administrative authority and participant authorization are therefore represented as separate concepts within the contract.
+This distinction is important: the use of smart contracts for financial operations does not mean that every administrative or operational aspect of the platform is fully decentralized.
 
----
-
-13. On-Chain Data Integrity
+15. On-Chain Data Integrity
 
 Project state is stored directly in the smart contract.
 
-The contract records information necessary to reconstruct the financial state of a project, including its participants, amounts, fees, escrow status, completion state, and dispute resolution.
+The contract records information necessary to reconstruct the financial state of a project, including:
 
-This creates a persistent on-chain representation of the project lifecycle.
+- Participants.
+- Project amounts.
+- Fees.
+- Escrow status.
+- Completion status.
+- Dispute information.
+- Resolution data.
 
-The platform interface can read this state, but the underlying financial state is maintained by the blockchain execution layer.
+This creates a persistent on-chain representation of the project's financial lifecycle.
 
----
+The platform interface can read and display this state, but the underlying financial state is maintained by blockchain execution.
 
-14. Execution Flow
+16. Execution Flow
 
 A simplified normal project lifecycle is:
 
-1. Project terms prepared
+1. Project Terms Prepared
           ↓
-2. Client authorization
+2. Employer Authorization
           ↓
-3. Freelancer authorization
+3. Freelancer Authorization
           ↓
-4. Signatures submitted
+4. Signatures Submitted
           ↓
-5. Smart contract verifies signatures
+5. Smart Contract Verifies Signatures
           ↓
-6. Balances and allowances verified
+6. Balances and Allowances Verified
           ↓
-7. TRC20 USDT transferred to escrow
+7. TRC20 USDT Transferred to Escrow
           ↓
-8. Project marked as frozen
+8. Project Marked as Frozen
           ↓
-9. Project completed
+9. Work and Completion Process
           ↓
-10. Release transaction
+10. Release Transaction
           ↓
-11. Contract calculates settlement
+11. Contract Calculates Settlement
           ↓
-12. TRC20 USDT distributed
+12. TRC20 USDT Distributed
           ↓
-13. Project marked completed
+13. Project Marked as Completed
 
 The dispute path branches from the frozen state:
 
@@ -389,102 +425,242 @@ Frozen Project
       ↓
 Dispute Initiated
       ↓
+Evidence and Review Process
+      ↓
 Resolution
       ↓
-Distribution
+Contractual Distribution
       ↓
-Completed
+Final Settlement
 
----
-
-15. Resource Considerations on TRON
+17. TRON Network Resource Considerations
 
 Smart-contract execution on TRON consumes network resources, particularly Energy for contract execution and Bandwidth for transaction data.
 
-CryptoLance's financial operations involve several resource-consuming components, including:
+CryptoCoPact's financial operations involve several resource-consuming components, including:
 
-- cryptographic verification
-- persistent storage
-- project-state updates
-- TRC20 contract calls
-- token transfers
-- event emission
+- Cryptographic verification.
+- Persistent storage.
+- Project-state updates.
+- TRC20 contract calls.
+- Token transfers.
+- Event emission.
 
-The escrow initialization path is particularly substantial because it combines authorization verification, token validation, multiple token interactions, and project-state initialization in one operation.
+The escrow initialization path is particularly resource-intensive because it combines authorization verification, token validation, multiple token interactions, and project-state initialization.
 
-Consequently, runtime optimization should be based on measured Energy consumption rather than assumptions about a single instruction or operation.
+Consequently, resource planning and runtime optimization should be based on measured Energy consumption rather than assumptions about individual operations.
 
----
+The Mainnet preparation process must account for the network resources required to support the intended transaction model.
 
-16. Engineering Principle
+18. Application and Backend Coordination
 
-The architecture follows a simple principle:
+The smart contract is one component of the complete CryptoCoPact platform.
 
-«The blockchain should enforce the financial rules that matter.»
+The application layer supports operations that do not need to be stored directly on-chain, including:
 
-The frontend can provide the user experience.
+- User accounts and profiles.
+- Project publication.
+- Applications and selection.
+- Agreement preparation.
+- Messaging.
+- Evidence and dispute information.
+- Ratings and reputation.
+- Application-level notifications.
+- Blockchain interaction and synchronization.
 
-The backend can coordinate application-level operations.
+The backend coordinates application operations and communicates with the blockchain where required.
 
-But the critical financial state and settlement rules are implemented at the smart-contract layer.
+The frontend provides the user interface and wallet interaction.
 
-This creates a separation between:
+The architecture therefore separates:
+
+Frontend
+    ↓
+Application Backend
+    ↓
+Blockchain Interaction
+    ↓
+Smart Contract
+    ↓
+TRC20 USDT Settlement
+
+This separation helps keep application-level information distinct from contract-controlled financial state.
+
+19. Blockchain State Verification and Synchronization
+
+The application must distinguish between a transaction being submitted and a transaction being successfully confirmed.
+
+A wallet interaction or frontend response alone is not sufficient to establish the final financial outcome.
+
+The platform must account for:
+
+- Transaction submission.
+- Transaction confirmation.
+- Contract execution results.
+- Updated on-chain project state.
+- Backend synchronization.
+- Frontend status updates.
+
+Where a transaction is interrupted or its response is delayed, the application must be able to reconcile its displayed state with the actual blockchain state.
+
+The blockchain remains the authoritative source for financial operations controlled by the contract.
+
+20. Security and Validation Principles
+
+CryptoCoPact's architecture separates user interaction, application validation, and financial enforcement.
+
+The principal responsibilities are:
+
+Frontend
+
+- User interaction.
+- Wallet connection.
+- Display of project and transaction information.
+- Submission of user-authorized operations.
+
+Backend
+
+- Authentication and authorization.
+- Application-level validation.
+- Project and user management.
+- Coordination of blockchain operations.
+- Synchronization and recovery.
+
+Smart Contract
+
+- Signature verification.
+- Financial validation.
+- Escrow operations.
+- Project state enforcement.
+- Payment distribution.
+- Contract-controlled financial accounting.
+
+The browser is not treated as a trusted authority for sensitive operations.
+
+Critical financial state transitions must be validated and enforced at the appropriate backend or smart-contract layer.
+
+Security preparation for production also requires secure infrastructure, appropriate key management, additional testing, and independent review.
+
+21. Current Implementation Status
+
+The core financial architecture described in this document has been implemented and tested in TRON testnet development environments.
+
+The documented implementation includes:
+
+- Solidity smart-contract logic.
+- TRC20 USDT integration.
+- Wallet signature verification.
+- Escrow initialization.
+- Project state management.
+- Normal settlement.
+- Dispute initiation.
+- Dispute resolution.
+- Platform fee accounting.
+- Automated platform withdrawal logic.
+- Reentrancy protection.
+- Ownership management.
+
+The platform has progressed through three successive public testnet development and testing phases.
+
+Phase 4 is currently under development and includes a significantly redesigned user interface and further platform improvements.
+
+The previous Phase 3 public testing environment is expected to be taken offline as development moves forward.
+
+Mainnet deployment has not yet taken place.
+
+The implementation and testnet testing described here should not be interpreted as a completed independent security audit or confirmation of production readiness.
+
+22. Mainnet Preparation
+
+Moving the platform to Mainnet requires additional technical and operational preparation.
+
+This includes:
+
+- Production smart-contract deployment.
+- Backend and database hardening.
+- Production hosting.
+- Secure key and credential management.
+- Network-resource planning.
+- Additional end-to-end testing.
+- Transaction monitoring.
+- Backup and recovery procedures.
+- Appropriate independent security review.
+
+TRON Energy is a particularly important resource for the platform's intended transaction model.
+
+The required network-resource arrangements must be established before production deployment.
+
+The staking and infrastructure requirements are part of the broader Mainnet preparation process and should be evaluated separately from the contract's functional architecture.
+
+23. Engineering Principle
+
+The architecture follows a central principle:
+
+The blockchain should enforce the financial rules that matter.
+
+The frontend provides the user experience.
+
+The backend coordinates application-level operations.
+
+The smart contract validates authorization, controls escrowed funds, enforces financial state transitions, and performs contractual settlement.
+
+The resulting separation is:
 
 User Interface
       ↓
 Application Coordination
       ↓
+Wallet Authorization
+      ↓
 Blockchain Enforcement
       ↓
-TRC20 Settlement
+TRC20 USDT Settlement
 
-The blockchain layer remains responsible for the final financial state transitions.
+The blockchain layer remains responsible for the final financial state transitions assigned to the smart contract.
 
----
+24. Conclusion
 
-17. Current Implementation
+CryptoCoPact combines a web-based work platform with TRON smart-contract infrastructure to support project agreements, escrow, payment release, and dispute-related settlement.
 
-The core architecture described above has been implemented and tested on the TRON test environment.
+Its architecture connects:
 
-The implementation includes:
+- Cryptographic participant authorization.
+- TRC20 USDT.
+- Smart-contract escrow.
+- On-chain project state.
+- Normal payment release.
+- Dispute resolution.
+- Contract-controlled financial distribution.
 
-- Solidity smart-contract logic
-- TRC20 USDT integration
-- wallet signature verification
-- escrow initialization
-- project state management
-- normal settlement
-- dispute initiation
-- dispute resolution
-- platform fee accounting
-- automated platform withdrawal logic
-- reentrancy protection
-- ownership management
+The smart contract is not simply a payment endpoint. It is the financial enforcement layer that validates authorization, controls committed funds, manages project state transitions, calculates settlement amounts, and records the resulting financial state.
 
-The result is a working implementation of the core CryptoLance financial lifecycle rather than a purely conceptual architecture.
+The platform has progressed through three successive public testnet development and testing phases. Phase 4 is currently under development, while Mainnet deployment remains a subsequent milestone requiring further technical and operational preparation.
+
+CryptoCoPact's architecture provides the technical foundation for a global work and payment platform designed to support both digital freelancing and physical and on-site work.
 
 ---
 
-Conclusion
+Core Technical Parameters
 
-CryptoLance implements a complete programmable project-settlement lifecycle on TRON.
+Component| Architecture
+Current Platform Name| CryptoCoPact
+Previous Name| CryptoLance
+Blockchain Network| TRON
+Smart Contract Language| Solidity
+Settlement Asset| TRC20 USDT
+Wallet Authorization| Cryptographic signatures
+Signature Verification| "ecrecover"
+Escrow Initialization| "freezeFunds()"
+Normal Settlement| "releaseFunds()"
+Dispute Initiation| "initiateDispute()"
+Dispute Settlement| "releaseFundsAfterDispute()"
+Contract Protection| Reentrancy guard
+Administrative Control| Contract ownership mechanism
+Development Status| Phase 4 in development
+Previous Testing| Three public testnet development phases
+Mainnet| Not yet deployed
 
-At its core, the system connects:
-
-cryptographic authorization
-
-→ TRC20 USDT
-
-→ smart-contract escrow
-
-→ on-chain project state
-
-→ normal or disputed settlement
-
-→ programmable distribution
-
-The architecture is designed so that the smart contract is not simply a payment endpoint.
-
-It is the layer that validates authorization, controls escrowed funds, enforces project state transitions, calculates settlement amounts, and records the resulting financial state.
-
-This provides the technical foundation for a cross-border project-based work platform in which payment and settlement rules can be executed directly by blockchain infrastructure.
+Project: CryptoCoPact
+Website: https://cryptocopact.com
+GitHub: https://github.com/goldman0020/cryptolance-paper
+Contact: ContactMyPlatform@proton.me
