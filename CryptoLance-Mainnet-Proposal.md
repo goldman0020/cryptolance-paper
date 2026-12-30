@@ -1,385 +1,297 @@
-# CryptoLance: Initial Funding Requirements and Fee Economics
+CryptoCoPact — Mainnet Preparation and Deployment Proposal
 
-## 1. Initial Funding Requirements
+1. Introduction
 
-CryptoLance requires a modest amount of initial funding to launch publicly on the TRON Mainnet. This funding will cover the technical infrastructure, smart contract deployment, and the initial resources needed to operate the platform.
+CryptoCoPact is a blockchain-based work and payment platform built on the TRON network.
 
-The estimated costs are:
+Previously developed under the CryptoLance name, the platform continues its development under the CryptoCoPact brand and the domain:
 
-| Expense | Estimated Cost |
-| :--- | :--- |
-| One-year domain registration | $12–20 |
-| Server hosting for the first three months | $45–90 |
-| Database hosting for the first three months | $15–30 |
-| TRON Mainnet smart contract deployment (estimated network fees) | $100–200 |
-| Initial TRX reserve for platform operations | $20–50 |
-| Contingency and unexpected expenses | $30–50 |
-| **Estimated total** | **$222–440** |
+https://cryptocopact.com
 
-Allowing for service-price fluctuations and additional expenses, a practical initial cash budget of approximately $250–450 should be sufficient for this stage.
+The platform connects employers with freelancers, skilled workers, and service providers through a structured environment for project agreements, financial commitments, work execution, and payment settlement.
 
-This budget covers the initial launch. Longer-term operating costs, infrastructure expansion, marketing, and future development are expected to be gradually funded through the platform's revenue.
+Its two principal service areas are:
 
-## 2. Blockchain Operating Costs per Contract
+- Digital Freelancing: Online projects and remote professional services.
+- Physical and On-site Work: Real-world tasks and services performed by skilled workers and service providers.
 
-An important factor in CryptoLance's operating economics is the cost of executing smart contract operations throughout the lifecycle of a project.
+CryptoCoPact is not simply a job board or a conventional payment service. It combines work-related application workflows with wallet-based participation and smart-contract-supported financial operations.
 
-Based on current estimates of TRX burned during operations on the TRON network:
+This document outlines the platform's current development status, the remaining preparation required for Mainnet deployment, and the network-resource requirements associated with its intended operating model.
 
-- Initial fund-freezing operation: approximately 35 TRX
-- Other operations throughout the contract lifecycle, including fund release and dispute handling: approximately 15 TRX
-- Estimated total for a complete contract lifecycle: 50 TRX
+2. Development Progress
 
-At an illustrative TRX price of $0.28:
+CryptoCoPact has been developed through successive stages over approximately two years.
 
-50 × $0.28 = $14
+The development process has included:
 
-Therefore, the estimated direct blockchain cost for a complete contract lifecycle is approximately $14.
+- Frontend implementation.
+- Backend development and integration.
+- TRON wallet connectivity.
+- Smart-contract development.
+- Project publication and application workflows.
+- Mutual agreement between employers and workers.
+- Smart-contract-based fund freezing.
+- Normal payment release.
+- Dispute initiation and post-dispute settlement.
+- Reputation and rating functionality.
+- Testing and refinement across successive development stages.
 
-An important characteristic of this cost is that it mainly depends on the type and number of network operations, rather than the financial value of the project. In other words, a $50 contract and a $50,000 contract may consume approximately the same network resources if they involve a similar sequence of operations.
+Three successive public testnet development and testing phases have been conducted.
 
-This makes the average project value an important factor in CryptoLance's operating economics.
+These stages provided practical environments for testing the platform's core workflows and identifying issues across the frontend, backend, wallet interaction, and smart-contract components.
 
-## 3. Fee Structure During the Initial Stage
+The project has therefore progressed beyond the initial concept and prototype stage.
 
-CryptoLance's current fee model charges 5% to each party: the employer and the freelancer. This represents a combined platform fee of 10%.
+However, successful testnet operation does not automatically establish production readiness. Mainnet deployment requires additional preparation and validation.
 
-During the early stage, however, when project numbers and average project values may still be relatively low, blockchain operating costs can consume a significant part of the platform's fee revenue.
+3. Current Development Stage — Phase 4
 
-For example, consider a $50 project:
+Phase 4 is currently under development.
 
-| Description | Amount |
-| :--- | :--- |
-| Employer fee (5%) | $2.50 |
-| Freelancer fee (5%) | $2.50 |
-| **Total platform fee revenue** | **$5.00** |
-| Estimated blockchain cost | $14.00 |
-| **Balance after blockchain cost** | **-$9.00** |
+This stage includes a significantly redesigned user interface and further improvements to the platform's overall experience.
 
-This calculation includes only direct blockchain costs, before server, database, and other operating expenses.
+The previous Phase 3 public testing environment is expected to be taken offline as development moves forward.
 
-One possible approach during the initial stage is therefore to temporarily increase the fee to 15–18% per party.
+Following its release, Phase 4 is intended to be available for a limited public testing period of approximately one month.
 
-At these rates, the combined fee would represent 30–36% of the project value. This structure can be evaluated against the fees charged by competing platforms and the different services and opportunities offered by CryptoLance.
+The purpose of this stage is to provide another opportunity for practical testing, feedback, and refinement before proceeding with the remaining Mainnet preparation.
 
-## 4. Why Higher Project Values Can Allow Lower Fees
+The Phase 4 testing process is particularly important for evaluating the integrated experience from both employer and freelancer perspectives.
 
-One of the economic advantages of CryptoLance is that blockchain execution costs do not necessarily increase with the financial value of a contract.
+4. Mainnet Deployment Requirements
 
-For example, if the average project value increases from $50 to $150, the estimated blockchain cost may remain around $14, while fee revenue triples at the same percentage.
+Moving from a testnet environment to Mainnet involves more than deploying the existing smart contracts to a different network.
 
-For a $150 project with a 5% fee from each party:
+The platform must be prepared to handle real-value transactions and continuous operational use.
 
-| Description | Amount |
-| :--- | :--- |
-| Employer fee (5%) | $7.50 |
-| Freelancer fee (5%) | $7.50 |
-| **Total platform fee revenue** | **$15.00** |
-| Estimated blockchain cost | $14.00 |
-| **Balance after blockchain cost** | **$1.00** |
+The principal preparation areas include:
 
-With a 6% fee from each party:
+4.1 Smart Contract Preparation
 
-- Employer fee: $9
-- Freelancer fee: $9
-- Total platform fee revenue: $18
-- Balance after blockchain cost: $4
+- Final review of the production contract implementation.
+- Verification of the financial workflow.
+- Validation of fund-freezing and release operations.
+- Validation of dispute-related settlement.
+- Review of access permissions and administrative controls.
+- Additional testing of relevant edge cases.
+- Appropriate independent security review before production use.
 
-Consequently, as the average project value increases, CryptoLance may be able to reduce its fee from the temporary 15–18% range to approximately 5–6% per party, while maintaining the same gross fee revenue per project as a $50 project charged at 15% per party.
+The testnet implementation provides a foundation for this work, but it should not be presented as an independently audited production contract.
 
-As these examples demonstrate, higher project values can reduce operating losses and improve profitability.
+4.2 Backend and Database Infrastructure
 
-This is why attracting higher-value projects, alongside smaller projects, is important for CryptoLance's long-term economic sustainability.
+The production backend must support reliable application operations and communication with the TRON network.
 
-## 5. Comparison with a Competing Platform's Fee Structure
+Preparation includes:
 
-To provide a clearer picture of CryptoLance's fee positioning, consider the fee structure of another platform:
+- Production database configuration.
+- Persistent data management.
+- Backend security hardening.
+- Transaction-state synchronization.
+- Error handling and recovery.
+- Backup and restoration procedures.
+- Logging and monitoring.
+- Protection of sensitive operational credentials.
 
-- Freelancer fee: 20% of the order value.
-- Buyer fee: 5.5% plus $3.50 for orders below $200.
+4.3 Hosting and Operational Infrastructure
 
-For a $50 order:
+A public Mainnet deployment requires dependable hosting and supporting infrastructure.
 
-| Description | Amount |
-| :--- | :--- |
-| Freelancer fee (20%) | $10.00 |
-| Buyer fee (5.5% + $3.50) | $6.25 |
-| **Combined fees** | **$16.25** |
+This includes:
 
-This represents 32.5% of the order value.
+- Production application hosting.
+- Backend hosting.
+- Database services.
+- Domain and DNS configuration.
+- HTTPS and secure communication.
+- Monitoring and operational maintenance.
+- Appropriate backup and recovery arrangements.
 
-For comparison:
+These requirements are separate from the TRON network-resource allocation described below.
 
-- CryptoLance at 15% per party: 30% combined.
-- CryptoLance at 18% per party: 36% combined.
-- CryptoLance at 5% per party: 10% combined.
+5. TRON Network Resources and TRX Staking
 
-Thus, at an initial rate of 15% per party, CryptoLance's combined fee is still slightly below this competitor's example. At 5% per party, the difference becomes considerably more significant.
+One of the important requirements for CryptoCoPact's intended operating model is obtaining sufficient TRON network resources, particularly Energy.
 
-However, CryptoLance's competitive advantages are not limited to fees.
+On the TRON network, smart-contract operations consume network resources. Depending on the available Energy and Bandwidth, transactions may also require TRX consumption.
 
-An important distinction is its ability to support real-world projects and physical services across borders, alongside conventional digital and freelance work.
+CryptoCoPact intends to use TRX staking to obtain Energy resources that can help cover the network costs associated with platform operations.
 
-For example, an employer could publish a project involving goods inspection, cargo verification, document preparation, local supervision, or specialized services in another country, and work with someone located there.
+The objective is to reduce direct TRX consumption for eligible smart-contract operations and support a more predictable transaction-cost model for users.
 
-This creates opportunities beyond the traditional scope of freelance websites, connecting employers, professionals, and skilled individuals in different parts of the world through clearly defined projects and contracts.
+The current preliminary estimate for the TRX staking requirement is approximately:
 
-## 6. Alternative Approach: Funding Through TRX Staking
+USD 19,000
 
-Alongside the limited-cash launch approach, another option could significantly improve CryptoLance's operating economics from the beginning.
+This estimate relates to the TRX staking and network-resource requirement.
 
-This approach involves approximately $19,000 in total funding:
+It should not be interpreted as the total cost of Mainnet deployment, nor as a guarantee that every transaction will be completely free of network costs.
 
-| Allocation | Estimated Amount |
-| :--- | :--- |
-| TRX staking to obtain Energy resources | $18,400 |
-| Initial cash expenses for the launch | $600 |
-| **Total** | **$19,000** |
+The actual Energy obtained from staking depends on network conditions, resource allocation, and the amount of TRX staked.
 
-As shown above, most of the capital in this model would remain in the platform owner's wallet as staked TRX. The estimated cash expenses for the initial launch would be limited to approximately $600.
+The required allocation must therefore be reviewed against expected transaction volume and the platform's operating assumptions before deployment.
 
-The TRON network allows TRX holders to stake their assets and receive network resources such as Energy. These resources can be used to execute smart contract operations, potentially reducing the platform's direct TRX consumption and making a lower fee structure possible.
+6. Platform Fee Model
 
-Unlike directly burning TRX to pay network costs, the staked TRX itself is not consumed simply because it is staked. It can become available again after the network's applicable unstaking and release process.
+CryptoCoPact's current platform fee model is:
 
-The amount of Energy received depends on the amount of TRX staked and overall network conditions. The estimates for this funding model are based on the operating scenarios and assumptions used in preparing the budget.
+Participant| Platform Fee
+Employer| 5%
+Freelancer| 5%
+Combined platform fees| 10%
 
-If sufficient Energy is available, CryptoLance could maintain its 5% fee per party from the beginning, while reducing its dependence on direct TRX consumption for contract operations.
+The freelancer also provides a performance deposit of 5% of the project value, subject to the applicable contractual rules.
 
-Under this model, the combined fee would be only 10% of the project value. Compared with the 32.5% fee in the competitor example above, this represents a difference of 22.5 percentage points in CryptoLance's favor.
+The fee model is designed around the platform's project and payment workflow.
 
-This could create a strong competitive advantage and help attract more users and projects.
+Obtaining sufficient Energy through TRX staking is intended to help manage network operating costs and support the continuation of the current fee structure.
 
-## 7. Summary: Two Possible Launch Paths
+The platform's actual operating economics will depend on transaction volume, average project value, network conditions, hosting expenses, and other operational costs.
 
-CryptoLance has two possible approaches to launching on the TRON Mainnet.
+The current fee model should not be interpreted as a guarantee of profitability.
 
-**Path One: Launch with a Limited Cash Budget**
+7. Why Network Resources Matter
 
-- Initial funding: approximately $250–450.
-- Blockchain operations paid through TRX consumption.
-- Estimated blockchain cost per complete contract lifecycle: approximately $14.
-- A temporary fee of 15–18% per party may be considered, particularly for smaller projects.
-- Fees could be reduced as average project values increase and operating economics improve.
+For a project-based work platform, the cost of blockchain operations is an important part of the user experience.
 
-**Path Two: Funding Through TRX Staking**
+Employers and freelancers need to understand the financial commitments associated with an agreement before proceeding.
 
-- Total funding target: approximately $19,000.
-- Approximately $18,400 allocated to TRX staking and Energy resources.
-- Approximately $600 allocated to initial cash expenses.
-- Objective: maintain a 5% fee per party from the beginning, subject to sufficient Energy resources.
+TRX staking offers a way to obtain Energy resources without permanently consuming the staked TRX simply through staking itself.
 
-The main difference between these approaches is how blockchain operating costs are covered. In the first path, costs are primarily paid through TRX consumption. In the second, staked TRX provides Energy resources that can be used for smart contract operations.
+This can provide a more sustainable approach to managing recurring smart-contract execution costs, subject to the network's applicable staking, resource allocation, and unstaking rules.
 
-The choice between these approaches depends on the amount of funding available, expected transaction volume, and the practical assessment of network resource requirements.
+The purpose is not merely to reduce an operational expense. It is to support an accessible and practical payment experience for participants using the platform across geographical boundaries.
 
-Importantly, the $19,000 target is not a technical requirement for deploying CryptoLance on Mainnet. It is an alternative strategy for optimizing operating costs and supporting lower platform fees.
+8. Additional Mainnet Preparation
 
-## 8. Financial Participation Opportunity in CryptoLance
+In addition to network resources, several areas require attention before production deployment.
 
-CryptoLance has been developed and tested over approximately two years, using the founder's personal time and resources. Most of the technical infrastructure is now in place. The main objective at this stage is to secure the resources needed for Mainnet deployment and the platform's entry into the public market.
+Security and Validation
 
-This creates an opportunity for individuals who are interested in the project's development and would also like to participate financially in its growth.
+- Further end-to-end testing.
+- Review of smart-contract behavior.
+- Backend security assessment.
+- Wallet authorization validation.
+- Testing of interrupted and recovered transactions.
+- Review of administrative permissions.
+- Appropriate independent technical review.
 
-The proposed model is based on contributing to the initial funding and receiving a proportional share of the platform's actual distributable operating profit.
+Operational Readiness
 
-**Funding Target and Participation Amounts**
+- Production hosting configuration.
+- Database backup and recovery.
+- Monitoring and incident response.
+- Transaction reconciliation.
+- User support procedures.
+- Operational documentation.
 
-The funding target for this stage is up to $19,000, intended to support the launch and provide Energy resources through TRX staking.
+User Experience
 
-The suggested minimum contribution is $200, although contributions of $100 are also welcome.
+- Phase 4 public testing.
+- Employer-side workflow validation.
+- Freelancer-side workflow validation.
+- Wallet connection and transaction testing.
+- Interface refinement based on practical feedback.
 
-There is no fixed upper limit for an individual contribution. Each participant's share of the investor profit pool will be proportional to their contribution.
+These activities are part of preparing the complete platform rather than treating smart-contract deployment as the only remaining task.
 
-Since the target for this funding round is $19,000, contributions will be accepted until the target is reached. Priority will therefore be given to participants who confirm their participation and provide their contributions earlier.
+9. Mainnet Deployment Approach
 
-**Choosing the Appropriate Funding Path**
+The proposed progression toward Mainnet is structured around the following stages:
 
-The feasibility of reaching the $19,000 target will become clearer within a limited period.
+Stage 1 — Phase 4 Development
 
-If it becomes clear that the full target is unlikely to be reached, CryptoLance will proceed with the first, limited-budget launch path instead. In that case, fundraising will be limited to the initial amount of approximately $250–450 needed to launch the platform, and further contributions will generally not be required.
+Complete the redesigned interface and remaining development work.
 
-The participation share of each individual will then be calculated according to the actual total amount raised.
+Stage 2 — Public Testing
 
-**A Small Financial Benefit for Early Supporters**
+Release Phase 4 for its intended public testing period and collect practical feedback from employers and freelancers.
 
-The proposed allocation of 30% of CryptoLance's distributable net operating profit to contributors is intended as a modest financial benefit and a way to recognize and appreciate their early support.
+Stage 3 — Technical Validation
 
-The main purpose of this initiative is to secure the initial resources needed to launch CryptoLance and turn its existing infrastructure into an active international marketplace.
+Review the integrated frontend, backend, database, wallet interactions, and smart-contract workflows.
 
-Every contribution, even a small one, can help move the project closer to that goal.
+Stage 4 — Mainnet Infrastructure Preparation
 
-**Profit Payment: Initial Grace Period**
+Prepare production hosting, database services, security controls, monitoring, and recovery procedures.
 
-To allow CryptoLance sufficient time to launch publicly, attract users, and establish operating revenue, an initial grace period of 6–12 months is proposed for profit payments.
+Stage 5 — TRON Resource Preparation
 
-During this period, if the platform generates distributable net operating profit, each participant's share will be calculated and recorded as accrued profit. Cash payments will begin after the grace period.
+Evaluate and obtain the TRX staking allocation required to support the intended Energy model.
 
-After that period, accrued profit and each participant's monthly share will be paid on a monthly basis.
+Stage 6 — Production Deployment
 
-In other words, the grace period postpones payment; it does not exclude the participant's share of distributable profit generated during that period.
+Deploy the validated production components and begin a controlled Mainnet launch.
 
-**How Investor Profit Is Calculated**
+The progression between these stages will depend on development results, technical validation, and available operational resources.
 
-The proposal is to allocate 30% of CryptoLance's distributable net operating profit to the contributors as a group.
+No specific Mainnet launch date is established by this document.
 
-Net operating profit is calculated after deducting direct blockchain expenses, necessary server and database costs, and the agreed contingency reserve.
+10. Current Status and Remaining Work
 
-Each participant's share is determined by their contribution as a proportion of the total capital raised.
+The current status can be summarized as follows:
 
-**Formula:**
+Area| Status
+Core platform development| Developed
+Frontend and backend integration| Implemented and tested
+TRON wallet integration| Implemented and tested
+Smart-contract payment workflow| Implemented and tested on testnet
+Fund freezing and release| Tested on testnet
+Dispute and post-dispute workflow| Tested on testnet
+Reputation system| Implemented and tested
+Phase 4| In development
+Production infrastructure| Requires preparation
+Mainnet smart-contract deployment| Not yet completed
+TRX staking for Energy| Required; preliminary estimate approximately $19,000
+Production security validation| Further work required
 
-Individual monthly share = (Individual contribution ÷ Total capital raised) × 30% × Monthly distributable net operating profit
+This distinction is important: the platform has substantial development and testnet work behind it, while Mainnet deployment and production validation remain future stages.
 
-For example, if total capital raised is $19,000 and monthly distributable net operating profit is $1,000, the contributor pool will receive $300.
+11. Community Support and Voluntary Contributions
 
-The distribution would be:
+CryptoCoPact welcomes constructive participation from developers, testers, researchers, and members of the TRON ecosystem.
 
-| Individual Contribution | Share of Total Capital | Monthly Share of $300 |
-| :--- | :--- | :--- |
-| $100 | 0.526% | $1.58 |
-| $200 | 1.053% | $3.16 |
-| $500 | 2.632% | $7.89 |
-| $1,000 | 5.263% | $15.79 |
-| $5,000 | 26.316% | $78.95 |
-| $19,000 | 100% | $300.00 |
+The project can benefit from voluntary contributions in areas such as:
 
-All amounts in this table represent profit distributions. They do not include repayment of the original contribution.
+- Technical reviews.
+- Code reviews.
+- Smart-contract testing.
+- Backend and frontend testing.
+- Security observations.
+- User experience feedback.
+- Documentation improvements.
+- Research and technical discussion.
+- Sharing the project with relevant communities.
 
-**How the Distribution Changes if the Initial Funding Target Is Reduced**
+Participation is voluntary and does not imply financial investment, ownership, equity, profit-sharing rights, or any guaranteed financial return.
 
-If the $19,000 target is not feasible within the initial fundraising period, CryptoLance can proceed with the limited-budget launch.
+The objective is to encourage useful community involvement as the platform continues its development toward Mainnet.
 
-The following examples show how the same $300 monthly contributor pool would be distributed under two smaller funding scenarios.
+12. Conclusion
 
-**Scenario One: Total Capital Raised — $440**
+CryptoCoPact has progressed through approximately two years of development and three successive public testnet development and testing phases.
 
-| Individual Contribution | Share of Total Capital | Monthly Share of $300 |
-| :--- | :--- | :--- |
-| $100 | 22.73% | $68.18 |
-| $200 | 45.45% | $136.36 |
-| $300 | 68.18% | $204.55 |
-| $400 | 90.91% | $272.73 |
-| $440 | 100% | $300.00 |
+Its core purpose is to connect employers and workers across geographical boundaries through structured project agreements and blockchain-supported payment processes.
 
-**Scenario Two: Total Capital Raised — $250**
+The platform is now progressing through Phase 4, with a significantly redesigned interface and further refinement underway.
 
-| Individual Contribution | Share of Total Capital | Monthly Share of $300 |
-| :--- | :--- | :--- |
-| $100 | 40% | $120 |
-| $200 | 80% | $240 |
-| $250 | 100% | $300 |
+The next major objective is to complete the remaining technical, security, infrastructure, and operational preparation required for Mainnet deployment.
 
-These examples illustrate how the contributor pool is distributed according to each participant's share of the total capital raised.
+A preliminary TRX staking estimate of approximately USD 19,000 has been identified for obtaining the Energy resources needed to support the intended transaction model.
 
-They also show that when the initial funding requirement is limited to $250–450, even a relatively small contribution can represent a substantial share of the contributor pool.
+This is one important part of the Mainnet preparation process, not the total deployment budget.
 
-As explained earlier, raising $19,000 is not essential for deploying CryptoLance on Mainnet. That larger target is intended primarily to support TRX staking, provide Energy, reduce blockchain operating costs, lower platform fees, improve user satisfaction, and strengthen operating profitability.
+CryptoCoPact is continuing the development of an existing platform, moving from successive testnet stages toward a production environment.
 
-## 9. Return of Original Capital and Conclusion of Participation
+The focus now is on completing the remaining work, validating the integrated system, preparing the necessary network resources, and building a reliable foundation for public operation.
 
-Repayment of the original contribution will be separate from monthly profit distributions.
+---
 
-During the initial stage, contributed capital will be used for the launch, network resources, and the development of CryptoLance's operations. Repayment of the original capital will be deferred until the platform reaches an appropriate financial position.
+CryptoCoPact
+Work Without Borders. Connect Without Limits.
 
-The proposed approach is to return each participant's original contribution in a single payment, rather than through small monthly installments, once the platform has sufficient financial capacity.
-
-Repayment will be funded from future platform revenue and financial reserves, separately from monthly profit distributions.
-
-Each participant therefore has two distinct financial interests under the proposed model:
-
-- A share of the platform's distributable net operating profit, payable after the initial grace period.
-- Return of the original contribution when the platform is financially ready.
-
-Until the original contribution has been fully repaid, the participant's profit share will continue to be calculated using their initial contribution amount.
-
-Repayment may begin when the platform meets at least one of the following financial conditions:
-
-- The platform has recorded positive operating profit for at least three consecutive months.
-- Sufficient cash reserves and financial resources are available.
-- Repayment will not disrupt ongoing operations, necessary expenses, or the Energy resources required for smart contract operations.
-
-Each participant's original contribution will be repaid in full in a single payment. Upon full repayment of the original contribution, that individual's financial participation and all associated investment rights and benefits, including entitlement to future profit distributions, will automatically terminate. Any accrued but unpaid profit share up to the date of full repayment will remain payable and will be settled separately.
-
-Participants may also receive priority consideration for future employment opportunities, referrals, or other benefits, subject to future management decisions.
-
-**Transparency and Reporting**
-
-Periodic reports will be provided, as far as practicable, covering platform fee revenue, operating expenses, distributable profit, each participant's share, financial reserves, and capital repayment status.
-
-The proposed participation is based on actual platform performance. It does not involve a fixed profit payment or a guaranteed repayment date.
-
-## 10. Learn More About CryptoLance and Its Development
-
-Those who would like to review the technical progress and testing completed so far are welcome to visit the official TRON DAO Forum discussion.
-
-The discussion includes development updates, testing reports, technical reviews, and responses concerning the platform's operation:
-
-https://forum.trondao.org/t/cryptolance-platform-a-decentralized-freelance-platform-for-global-contracts-and-wallet-to-wallet-payments-on-tron/34245/139
-
-You can also explore the current Phase 3 public test environment:
-
-https://cryptolance2.onrender.com
-
-For additional information, please contact:
-
-Email: ContactMyPlatform@proton.me
-
-LinkedIn:
-https://www.linkedin.com/in/ali-kaharkaboodi-4411444a
-
-CryptoLance now needs less capital for developing an idea and more practical resources to bring its already-developed infrastructure into public operation and turn it into a real international marketplace.
-
-## 11. How to Support or Participate in CryptoLance
-
-Anyone interested in supporting CryptoLance can contribute through one of the following public fundraising pages:
-
-Giveth:
-https://www.giveth.io/project/cryptolance
-
-CryptoLance Campaign:
-https://goldman0020.github.io/cryptolance-campaign/
-
-These pages are intended for financial support and donations to help CryptoLance move toward its Mainnet launch.
-
-**Registering a Contribution as Financial Participation**
-
-A donation made through Giveth or the CryptoLance campaign is not automatically registered as an investment or financial participation.
-
-However, anyone who wishes to have their contribution included in the proposed financial participation arrangement should contact the founder before making the payment.
-
-Please send a message through LinkedIn or email stating:
-
-- Your full name
-- Your contact details and email address
-- Your wallet address
-- The amount you intend to contribute
-- Your intention to have this contribution registered under the CryptoLance financial participation proposal
-
-Contact channels:
-
-LinkedIn:
-https://www.linkedin.com/in/ali-kaharkaboodi-4411444a
-
-Email:
-ContactMyPlatform@proton.me
-
-After reviewing the request, the founder will confirm whether the proposed contribution is accepted for registration under the financial participation arrangement.
-
-Once written confirmation has been received, the participant can make the contribution through one of the designated fundraising pages listed above.
-
-After the payment is completed, the participant should send the payment screenshot and any relevant details through the same contact channel used for the initial request.
-
-Once the payment and prior approval have been verified:
-
-- The participant's name and contribution amount will be entered into the CryptoLance investor register.
-- The contribution will be recorded under the agreed financial participation terms.
-- A written confirmation will be issued as the participant's receipt.
-
-Only contributions that have been discussed in advance, explicitly accepted by the founder, and subsequently registered will be included in the financial participation arrangement. Other donations remain general financial support for CryptoLance.
-
-CryptoLance
-
-An international project marketplace built around smart contracts, secure project agreements, and opportunities for both digital and real-world services.
-
-The infrastructure has been developed. The next step is bringing it to the market.
+Website: https://cryptocopact.com
+GitHub: https://github.com/goldman0020/cryptolance-paper
+Contact: ContactMyPlatform@proton.me
+Founder and Developer: Ali Kaharkaboodi
