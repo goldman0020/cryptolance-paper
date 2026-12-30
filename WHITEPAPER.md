@@ -1,817 +1,604 @@
-CryptoLance
+CryptoCoPact
 
-A Blockchain-Based Infrastructure for Global Project Contracts, Escrow, and Borderless Settlement
+Blockchain-Based Infrastructure for Global Work Agreements, Escrow, and Payments
 
-Whitepaper — Version 2.0
-September 2026
+Whitepaper — Version 3.0 | December 2026
+
+Formerly CryptoLance
+
+---
 
 Abstract
 
-CryptoLance is a blockchain-based platform designed to make global project work easier to organize, fund, and settle across borders.
+CryptoCoPact is a blockchain-based work and payment platform developed to connect employers with freelancers, skilled workers, and service providers across geographical boundaries.
 
-Its first application is freelance work, but the underlying idea is broader: project-based agreements should be able to operate through programmable contracts, escrow, and borderless digital settlement.
+The platform addresses two major areas of work:
 
-CryptoLance combines a conventional web application with blockchain infrastructure on TRON.
+- Digital freelancing and remote professional services.
+- Physical and on-site work performed in the real world.
 
-Users can create projects, agree on contractual conditions, commit funds through smart-contract escrow, work through defined milestones, resolve disputes, and settle payments using TRC20 USDT.
+Built on the TRON network, CryptoCoPact combines a conventional web application with smart-contract-supported agreements, wallet-based transactions, fund freezing, payment release, and dispute resolution.
 
-The purpose is not to replace every traditional employment or financial system.
+The platform is designed to provide a structured environment in which employers and workers can establish agreements, commit funds, perform work, and settle payments through defined contractual processes.
 
-It is to provide another infrastructure option for people and organizations that need to collaborate across borders and may face limitations in conventional payment systems.
+CryptoCoPact does not require a proprietary platform token. Its payment model uses USDT on TRON.
 
-The project has been extensively developed and tested on the TRON Shasta testnet. The frontend and core blockchain workflows have undergone extensive validation, and the initial backend testing has now been successfully completed.
+The platform has progressed through three successive public testnet development and testing phases. Its core project, payment, and dispute workflows have been implemented and tested. Phase 4, featuring a significantly redesigned interface and further development, is currently in progress.
 
-The next major stage is production security hardening, infrastructure preparation, appropriate independent review, and eventual Mainnet deployment.
+The next major objective is completing the remaining technical and operational preparation required for Mainnet deployment.
 
-1. The Idea
+---
 
-The internet makes it possible for a person in one country to work for a client thousands of kilometers away.
+1. The Problem
 
-But communication is not the same as economic access.
+The internet has made international collaboration possible, but access to global work and payments remains uneven.
 
-A talented professional may have the skills and internet connection needed to complete a project, while still facing difficulties receiving international payment because of:
+Many skilled individuals face barriers when attempting to work with international employers. These barriers may include:
 
-banking limitations;
+- Limited access to international banking.
+- Geographic restrictions imposed by payment providers.
+- Difficulties receiving cross-border payments.
+- Currency and withdrawal limitations.
+- Dependence on financial intermediaries.
 
-geographic restrictions;
+Employers also face challenges when working with people they have not previously engaged.
 
-payment-provider availability;
+They need a clear process for establishing agreements, committing funds, defining responsibilities, and handling disagreements.
 
-currency barriers;
+These challenges are not limited to online freelancing. They also affect physical and on-site services, where employers need to connect with qualified workers across different locations.
 
-withdrawal restrictions;
+CryptoCoPact was developed to address these challenges through a unified work and payment platform.
 
-intermediary dependence.
+2. What CryptoCoPact Is
 
-Employers face a different problem.
+CryptoCoPact is not simply a job board or a conventional freelancing website.
 
-When working with someone they have never met, they need confidence that:
+It is a work and payment platform that integrates project agreements and blockchain-based financial processes.
 
-the agreed work will be performed;
+Its two principal service areas are:
 
-the funds will be available;
+Digital Freelancing
 
-payment conditions are clear;
+Connecting employers with freelancers for online projects, professional services, and remote work.
 
-milestones can be handled fairly;
+Physical and On-site Work
 
-disagreements have a defined resolution process.
+Connecting employers with skilled workers and service providers for real-world tasks, including driving, cleaning, cooking, maintenance, technical services, and other on-site activities.
 
-CryptoLance is designed around both sides of this problem.
+The platform is designed around the following general workflow:
 
-The goal is to connect agreement, funding, work, dispute resolution, and settlement within one coherent system.
+Project Publication → Application → Selection → Mutual Agreement → Fund Freezing → Work → Payment Release
 
-2. What CryptoLance Is
+When a disagreement occurs, the platform provides a dispute-handling process.
 
-CryptoLance is not simply a website for finding freelance jobs.
+Dispute → Evidence → Review → Decision → Contractual Settlement
 
-It is being built as blockchain-based contract infrastructure for project-based work.
+The objective is to bring agreement, funding, work, and payment into one coordinated platform.
 
-The initial workflow is:
+3. How the Platform Works
 
-Project → Agreement → Funding → Work → Verification → Settlement
+The employer initiates a project by publishing an advertisement describing the required work and its conditions.
 
-When a disagreement occurs:
+Freelancers or workers can review relevant opportunities and submit applications.
 
-Dispute → Evidence → Arbitration → Decision → Settlement
+The employer reviews applications and selects a suitable applicant.
 
-Blockchain is used where programmable execution and independently verifiable financial state provide a meaningful advantage.
+Before the contractual process proceeds, both parties must agree to the project conditions.
 
-Conventional application infrastructure is used where databases, communication, authentication, user interfaces, and other application services are more appropriate.
+Once mutual approval is established, the required funds and contractual commitments are handled through the platform's smart-contract workflow.
 
-3. How It Works
+The project then proceeds according to the agreed terms.
 
-A typical project can follow this lifecycle:
+Upon successful completion and the required approval, payment can be released according to the contract.
 
-An employer creates a project.
+If a disagreement occurs, the dispute mechanism can be activated.
 
-A freelancer applies or is selected.
-
-Both parties agree to the project conditions.
-
-The required contractual commitments are established.
-
-Project funds are placed into the appropriate escrow mechanism.
-
-The freelancer performs the work.
-
-Work can be organized around milestones where appropriate.
-
-Completed milestones or contractual conditions are verified.
-
-Funds are released according to the contract.
-
-The project is completed.
-
-If the parties disagree, the dispute process can be activated instead of leaving the problem entirely outside the platform.
-
-This creates a single conceptual lifecycle rather than separating communication, payment, escrow, and dispute handling into unrelated systems.
+This structure provides a defined process for both parties rather than relying entirely on informal payment promises.
 
 4. Smart-Contract Escrow
 
-Escrow is one of the central components of CryptoLance.
+Smart-contract escrow is one of the central components of CryptoCoPact.
 
-The purpose is straightforward:
+Its purpose is to establish a programmable mechanism for handling funds committed to an agreed project.
 
-The availability and release of project funds should be governed by defined contractual conditions rather than depending entirely on a future promise.
+Instead of relying exclusively on a future payment promise, the employer commits the required funds through the smart-contract process.
 
-Under the agreed contract conditions, funds can be committed through a smart contract before the relevant work is completed.
+The contract governs the handling of those funds according to its defined conditions.
 
-This provides value to both sides.
+For employers, this provides a structured way to establish financial commitments.
 
-For employers
+For workers, it provides greater confidence that the agreed payment has been committed before the work proceeds.
 
-The contract establishes how committed funds are handled and when they may be released.
+The contract also supports the release and dispute-related settlement processes.
 
-For freelancers
+Blockchain transactions provide independently verifiable records of contract-controlled financial operations.
 
-The existence of committed funds can provide greater confidence that payment is available when the contractual conditions are satisfied.
+5. Mutual Commitments
 
-The smart contract therefore acts as a programmable settlement mechanism, rather than merely functioning as a payment processor.
+CryptoCoPact is designed around contractual responsibilities for both parties.
 
-5. Performance Commitment
+The employer commits the project funds and applicable fees.
 
-The current CryptoLance model includes a performance-deposit mechanism for freelancers.
+The freelancer or worker provides the required contractual commitment, including the performance deposit specified by the platform's current rules.
 
-The current design uses a 5% performance deposit relative to the project value.
+The current model includes a 5% performance deposit relative to the project value.
 
-Its purpose is to create a form of mutual contractual commitment rather than simply generate additional platform revenue.
+The treatment of committed funds and deposits follows the applicable contractual conditions and dispute outcomes.
 
-The exact treatment of the deposit depends on the contract and applicable dispute outcome.
+This approach is intended to establish meaningful commitments rather than treating the platform as a simple payment-transfer service.
 
-This mechanism is part of the broader principle that both sides should have meaningful contractual obligations.
+6. Payment Release
 
-6. Milestones
+Payment release is governed by the agreed contractual conditions.
 
-Not every project should be treated as one large transaction.
+Once the required conditions for successful completion are satisfied, the relevant funds can be released through the smart contract.
 
-CryptoLance supports milestone-based project structures where appropriate.
+The process is designed to maintain consistency between the platform's application state and blockchain-controlled financial state.
 
-For example:
-
-Milestone → Verification → Release
-
-followed by:
-
-Milestone → Verification → Release
-
-This allows longer projects to be divided into smaller contractual stages and creates clearer state transitions for both the application and blockchain layers.
+The platform does not rely solely on a user's browser display to establish the authoritative status of a financial transaction.
 
 7. Dispute Resolution
 
-Real-world projects can involve disagreements.
+Disagreements can arise in any project-based working relationship.
 
-CryptoLance therefore treats dispute resolution as part of the contract lifecycle rather than as an entirely separate process.
+CryptoCoPact incorporates dispute handling into the contractual workflow.
 
-A dispute may involve:
+The process can involve:
 
-opening a dispute;
+- Opening a dispute.
+- Submitting relevant evidence.
+- Reviewing the case.
+- Arbiter involvement and decision-making.
+- Applying the contractual outcome.
+- Updating the relevant financial and application states.
 
-submitting relevant evidence;
+The system is designed to support human judgment where real-world circumstances cannot be evaluated by a smart contract alone.
 
-selecting or assigning an arbiter;
+The purpose of the dispute mechanism is to provide a structured process for resolving disagreements and determining the appropriate contractual settlement.
 
-arbitration;
+8. Reputation and Ratings
 
-recording the decision;
+Trust is important before, during, and after a transaction.
 
-settling the contract according to the applicable outcome.
+CryptoCoPact incorporates an automated reputation and rating mechanism connected to relevant platform activity.
 
-The arbitration system considers multiple factors when determining suitable arbiters, including relevant expertise, category compatibility, availability, workload, and potential conflicts of interest.
+The intention is to make reputation more closely associated with actual participation and contractual outcomes rather than relying entirely on subjective popularity.
 
-The objective is not to assume that smart contracts can understand every real-world situation.
+The platform's reputation system is designed to support more informed decisions by employers when evaluating potential applicants.
 
-Instead, the system provides a structured mechanism for situations where human judgment is required.
+Its operation follows the platform's defined rules and relevant recorded activities.
 
-8. Reputation
+9. Blockchain and Application Architecture
 
-Escrow can protect a transaction.
+CryptoCoPact separates blockchain responsibilities from conventional application infrastructure.
 
-Reputation can help build trust before the next transaction.
+Blockchain Layer
 
-CryptoLance therefore includes an event-based reputation and rating system.
+The blockchain provides the authoritative state for operations such as:
 
-The system can take relevant platform activity and contractual outcomes into account rather than relying only on subjective popularity.
+- Smart-contract execution.
+- Contract-controlled funds.
+- Financial transactions.
+- Fund freezing and release.
+- Contractual settlement.
 
-The current model includes concepts such as:
+Backend Layer
 
-positive events;
+The backend supports application functionality, including:
 
-negative events;
+- Authentication and authorization.
+- User profiles.
+- Project management.
+- Applications and agreements.
+- Messaging.
+- Dispute information.
+- Ratings and reputation.
+- Administrative operations.
+- Blockchain synchronization and orchestration.
+- Persistent application data.
 
-raw reputation;
-
-anti-rating weight;
-
-arbitration-related outcomes.
-
-The long-term objective is to make reputation increasingly connected to actual contractual behavior and verified platform activity.
-
-9. Blockchain and Application Infrastructure
-
-CryptoLance deliberately separates blockchain responsibilities from conventional application responsibilities.
-
-Blockchain
-
-The blockchain provides authoritative state for areas such as:
-
-smart-contract execution;
-
-escrow-controlled funds;
-
-blockchain transactions;
-
-contract-controlled settlement.
-
-Backend
-
-The backend provides application infrastructure such as:
-
-authentication;
-
-user profiles;
-
-projects;
-
-messaging;
-
-evidence and application data;
-
-dispute information;
-
-ratings;
-
-administrative functions;
-
-blockchain synchronization and orchestration.
-
-Frontend
+Frontend Layer
 
 The frontend provides:
 
-the user interface;
+- User interfaces.
+- Wallet interaction.
+- Project workflows.
+- Application and agreement management.
+- Presentation of application and blockchain information.
 
-wallet interaction;
+The general architectural separation is:
 
-project workflows;
-
-presentation of application and blockchain information.
-
-In simple terms:
-
-Frontend = User Interface
+Frontend = User Interaction
 
 Backend = Application Infrastructure
 
 Blockchain = Financial and Contract Authority
 
-This separation is a fundamental part of the architecture.
+This separation is fundamental to the platform's design.
 
 10. User Wallets
 
-CryptoLance is designed around wallet-based blockchain interaction.
+CryptoCoPact uses wallet-based blockchain interaction.
 
-Where an operation requires the user's own authorization, the user can interact through a compatible wallet such as TronLink.
+Users interact with compatible wallets, such as TronLink, when an operation requires their authorization.
 
-Conceptually:
+The general interaction model is:
 
-User → CryptoLance → Wallet → User Signature → TRON
+User → CryptoCoPact → Wallet → User Signature → TRON
 
-This preserves an important distinction between user-controlled assets and platform-level infrastructure.
+This approach preserves the distinction between user-controlled wallet assets and platform-level infrastructure.
 
-The platform is not designed to require control of a user's personal wallet merely to provide the application.
+The platform is not designed to require control of a user's personal wallet simply to provide its application services.
 
 11. Security Philosophy
 
-CryptoLance treats different layers of the system with different levels of trust.
+Security is a fundamental requirement for a platform that handles contractual commitments and blockchain-based payments.
 
-The browser is an untrusted environment.
+CryptoCoPact distinguishes between application data, user authorization, and blockchain-controlled financial state.
 
-Client-side data may be useful for interface state and caching, but it must not become the authority for sensitive operations.
+The browser is treated as an untrusted environment.
 
-The backend validates:
+Client-side information may support interface presentation and temporary application state, but it must not become the authority for sensitive operations.
 
-authentication;
+The backend is responsible for validating authentication, authorization, ownership, business rules, and application state.
 
-authorization;
-
-ownership;
-
-business rules;
-
-application state.
-
-The blockchain remains authoritative for blockchain-controlled financial state.
-
-The basic principle is:
-
-Client-side state may describe what the user sees. It must not determine what the system is allowed to do.
-
-This principle is particularly important for financial operations, administration, disputes, and contract settlement.
-
-12. Backend
-
-The backend has now progressed beyond the initial prototype stage.
-
-The first round of backend testing has been successfully completed, and the backend can now be considered functionally operational at the current development stage.
-
-Its purpose is to provide the persistent application layer required by the frontend and blockchain components.
-
-The current backend architecture covers areas including:
-
-authentication;
-
-users;
-
-projects;
-
-contract-related application data;
-
-disputes;
-
-ratings;
-
-messaging;
-
-administrative operations;
-
-blockchain-related orchestration;
-
-persistent storage.
-
-The next work is not simply to prove that a backend can exist, but to continue strengthening it for production conditions.
-
-That includes security hardening, operational controls, infrastructure reliability, recovery mechanisms, and production deployment preparation.
-
-13. Storage and State Synchronization
-
-CryptoLance uses both application state and blockchain state.
-
-Some information is naturally handled by the application backend, while financial and contract-controlled information must ultimately be verified against the blockchain.
-
-The architecture therefore follows a general model:
-
-Frontend → Backend → Blockchain
-
-with appropriate state verification between the layers.
-
-The system also considers situations where blockchain transactions are delayed, interrupted, rejected, or confirmed after a temporary loss of connectivity.
-
-This is important because a decentralized application cannot safely assume that the browser's last known state is always correct.
+The blockchain remains authoritative for financial operations controlled by smart contracts.
 
 The guiding principle is:
 
-The application should be able to recover from temporary inconsistencies rather than permanently trusting stale client state.
+Client-side state may describe what a user sees. It must not independently determine what the system is authorized to do.
 
-14. Server-Side Operations
+Production deployment requires appropriate security hardening, infrastructure controls, testing, and independent review.
 
-Some platform-level blockchain operations require controlled infrastructure.
+12. Backend and Persistent Infrastructure
 
-Where server-side signing is necessary, the intended model is:
+The backend is an essential component of CryptoCoPact.
 
-Authenticated Request → Authorization → Business Validation → Transaction Policy → Controlled Blockchain Operation
+It provides the application infrastructure needed to support users, projects, agreements, messaging, disputes, ratings, and blockchain-related operations.
 
-Private signing credentials must never be exposed to the frontend.
+Its development has progressed beyond the initial prototype stage.
 
-User-controlled operations remain conceptually separate:
+Backend functionality has undergone development and testing alongside the frontend and smart-contract components.
 
-User → Wallet → User Signature → Blockchain
-
-Maintaining this separation is an important security principle for the production architecture.
-
-15. Why TRON?
-
-CryptoLance currently uses TRON because its architecture is closely aligned with the project's payment requirements.
-
-The implementation relies on:
-
-TRC20 USDT;
-
-smart contracts;
-
-wallet-based interaction;
-
-TRON's stablecoin environment;
-
-TRON network resources such as Energy and Bandwidth.
-
-The project has been developed and extensively tested against the TRON Shasta testnet.
-
-The blockchain is not being used simply as a branding choice.
-
-It provides the programmable settlement and wallet-based payment infrastructure required by the current design.
-
-16. Economic Model
-
-CryptoLance currently uses a platform-fee model and does not require a proprietary platform token.
-
-The current platform fee is:
-
-5% of completed project value.
-
-The intention is to connect platform revenue to actual platform activity rather than introduce a speculative token simply to operate the service.
-
-The current blockchain payment asset is:
-
-TRC20 USDT
-
-on:
-
-TRON
-
-The economic parameters may evolve as actual usage provides evidence about appropriate incentives and costs.
-
-17. Current Development Status
-
-CryptoLance has progressed through several major stages.
-
-Foundation
-
-The initial architecture was established around:
-
-project-based work;
-
-programmable contracts;
-
-escrow;
-
-wallet-based settlement;
-
-dispute resolution;
-
-reputation.
-
-Frontend and Blockchain Integration
-
-The primary user workflow was implemented and integrated with TRON.
-
-Extensive Testnet Validation
-
-The system was repeatedly exercised on Shasta, including core project, contract, escrow, payment, dispute, arbitration, settlement, and recovery workflows.
-
-Reputation System
-
-An automated reputation and rating layer was integrated into the platform.
-
-Backend
-
-The backend has now reached a functional stage, and its initial tests have been completed successfully.
-
-Current Stage
-
-The project is moving toward:
-
-Security Hardening → Production Infrastructure → Mainnet Preparation
-
-The objective is now to strengthen what has already been built rather than simply add more frontend features.
-
-18. Testnet Before Mainnet
-
-The Shasta testnet has served as an engineering environment rather than merely a demonstration.
-
-Repeated testnet use has allowed the project to identify and correct issues involving:
-
-transaction confirmation;
-
-application state;
-
-wallet interaction;
-
-interrupted transactions;
-
-contract workflows;
-
-dispute processes;
-
-recovery behavior;
-
-interaction between frontend and blockchain components.
-
-This iterative process is particularly important because blockchain applications operate across several stateful systems at once.
-
-19. Mainnet Preparation
-
-Mainnet deployment is a separate milestone.
-
-It is not simply a matter of changing a network endpoint or deploying a contract to a different network.
-
-Before significant real-value activity, the production environment must be strengthened across several layers.
+Further work remains necessary to strengthen the backend for production conditions.
 
 This includes:
 
-backend security;
+- Security hardening.
+- Database protection.
+- Infrastructure reliability.
+- Access controls.
+- Recovery mechanisms.
+- Monitoring and operational controls.
+- Production deployment preparation.
 
-authentication and authorization;
+The objective is to establish a reliable application layer capable of supporting the platform's intended Mainnet operations.
 
-database security;
+13. Storage and State Synchronization
 
-storage controls;
+CryptoCoPact uses both application state and blockchain state.
 
-transaction validation;
+Some information is managed by the backend, while financial and contract-controlled information must ultimately be verified against the blockchain.
 
-signing protection;
+The architecture therefore requires synchronization and verification between its components.
 
-secret management;
+Frontend → Backend → Blockchain
 
-rate limiting;
+The platform also considers situations in which transactions are delayed, interrupted, rejected, or confirmed after temporary connectivity problems.
 
-logging and monitoring;
+The application must be able to recover from temporary inconsistencies rather than permanently relying on stale client-side information.
 
-backups and recovery;
+14. Controlled Blockchain Operations
 
-production hosting;
+Certain platform-level blockchain operations require controlled infrastructure.
 
-HTTPS;
+Where server-side signing is necessary, the intended process follows authorization and validation rules before a transaction is executed.
 
-blockchain resource management;
+Authenticated Request → Authorization → Business Validation → Transaction Policy → Controlled Blockchain Operation
 
-appropriate security review.
+Private signing credentials must not be exposed to the frontend.
 
-The project therefore distinguishes clearly between:
+User-authorized operations remain separate:
 
-Testnet functionality
+User → Wallet → User Signature → Blockchain
 
-and
+Maintaining this distinction is an important part of the platform's security architecture.
 
-Production security readiness.
+15. Why TRON?
 
-20. Beyond Freelancing
+CryptoCoPact uses TRON because its network infrastructure is aligned with the platform's payment requirements.
 
-Freelancing is the first practical application of CryptoLance.
+The implementation relies on:
 
-The underlying architecture can potentially support many forms of project-based work.
+- TRC20 USDT.
+- Smart contracts.
+- Wallet-based interaction.
+- TRON's stablecoin environment.
+- Network resources such as Energy and Bandwidth.
 
-Examples include:
+The project has undergone successive development and testing stages using TRON testnet environments.
 
-software development;
+TRON is not merely a branding choice. It provides the blockchain infrastructure used by the platform's current payment and contractual design.
 
-design;
+16. Economic Model
 
-consulting;
+CryptoCoPact uses a platform-fee model and does not require a proprietary token.
 
-engineering;
+The current model includes:
 
-technical services;
+- A 5% platform fee for the employer.
+- A 5% platform fee for the freelancer.
+- A performance deposit required from the freelancer under the applicable rules.
+- Dispute-related fees determined by the platform's contractual fee schedule.
 
-installation;
+The payment asset is TRC20 USDT on TRON.
 
-maintenance;
+The economic model is designed to connect platform revenue to actual project activity rather than relying on speculative token issuance.
 
-construction-related projects;
+The applicable fee and deposit rules are defined by the platform's operational and contractual terms.
 
-professional services;
+17. Development History and Current Status
 
-international project-based procurement.
+CryptoCoPact has been developed through successive stages.
 
-The common element is not the profession.
+Initial Foundation
 
-It is the structure:
+The original development began under the CryptoLance name, with the objective of building a global work and payment platform using blockchain-based contractual mechanisms.
 
-Agreement → Funding → Performance → Verification → Settlement
+Core Platform Development
 
-That is the broader infrastructure opportunity.
+The frontend, smart contracts, wallet interaction, project workflows, payment mechanisms, and dispute-related functionality were developed and integrated.
+
+Testnet Development and Testing
+
+Three successive public testnet development phases were conducted.
+
+These phases provided practical environments for testing and improving the platform's core workflows.
+
+Backend Development
+
+The backend was developed to support the platform's application infrastructure, persistent data, and blockchain synchronization.
+
+Current Stage — Phase 4
+
+The platform is currently progressing through Phase 4 development.
+
+This stage includes a significantly redesigned user interface and further improvements to the platform.
+
+The previous Phase 3 public testing environment is expected to be taken offline as development moves forward.
+
+Phase 4 is intended to be made available for a limited public testing period of approximately one month after release.
+
+Mainnet Preparation
+
+Mainnet deployment remains the next major operational milestone after the required development, security, infrastructure, and network-resource preparation.
+
+18. Testnet Development Before Mainnet
+
+Testnet development has been an important part of the engineering process.
+
+The three successive public testnet phases allowed the platform to be developed, exercised, and improved through practical testing.
+
+The testing process covered areas such as:
+
+- Wallet interaction.
+- Project workflows.
+- Contract execution.
+- Fund freezing.
+- Payment release.
+- Dispute handling.
+- Post-dispute settlement.
+- Transaction confirmation.
+- Application and blockchain synchronization.
+- Recovery from interrupted operations.
+
+This iterative process helped identify issues and improve consistency between the frontend, backend, and smart-contract components.
+
+Testnet validation is an important development milestone, but it does not by itself establish production security readiness.
+
+19. Mainnet Preparation
+
+Mainnet deployment requires more than deploying smart contracts to a different network.
+
+The platform must be prepared for real-value transactions and continuous operational use.
+
+The remaining preparation includes:
+
+- Production smart-contract deployment.
+- Backend and database hardening.
+- Secure authentication and authorization.
+- Transaction validation and signing protection.
+- Secret management.
+- Production hosting.
+- HTTPS and infrastructure configuration.
+- Logging and monitoring.
+- Backup and recovery systems.
+- TRON network-resource management.
+- Additional end-to-end testing.
+- Appropriate independent security review.
+
+A significant network-resource requirement is obtaining sufficient TRON Energy to support the intended transaction model and help cover transaction costs for users.
+
+The current estimate for TRX staking to obtain the required network resources is approximately USD 19,000.
+
+This estimate relates to the staking and network-resource requirement. It does not represent the total cost of Mainnet deployment and ongoing platform operations.
+
+Mainnet readiness must be evaluated across the complete technical and operational environment.
+
+20. Beyond Digital Freelancing
+
+CryptoCoPact's scope extends beyond conventional online freelancing.
+
+The platform is designed to support both remote digital services and physical work.
+
+Potential project categories include:
+
+- Software development.
+- Design.
+- Consulting.
+- Engineering.
+- Technical services.
+- Driving and transportation.
+- Cleaning and maintenance.
+- Cooking and hospitality services.
+- Installation and repair.
+- Other professional and on-site services.
+
+The common element is the structured relationship between an employer and a worker:
+
+Agreement → Commitment → Performance → Verification → Settlement
+
+The platform aims to make this process accessible across geographical boundaries.
 
 21. Progressive Decentralization
 
-CryptoLance is currently operated under centralized development and operational control.
+CryptoCoPact currently operates under centralized development and operational control.
 
-This reflects the practical requirements of building and maintaining an early-stage system.
+This reflects the practical requirements of building, maintaining, and preparing an early-stage platform.
 
-Decentralization is therefore treated as a process rather than a binary label.
+The use of smart contracts for financial and contractual operations does not mean that every aspect of the platform is fully decentralized.
 
-As the ecosystem grows, selected functions may gradually involve more independent participants, including:
+Decentralization is considered a progressive process.
 
-arbiters;
+As the platform and its community develop, selected functions may involve broader independent participation, including:
 
-technical contributors;
+- Arbiters.
+- Technical contributors.
+- Community participants.
+- Ecosystem partners.
+- Other relevant stakeholders.
 
-community participants;
-
-strategic partners;
-
-other ecosystem stakeholders.
-
-The objective is not to decentralize every component simply for the sake of decentralization.
-
-The objective is to distribute functions where doing so can improve trust, resilience, transparency, or neutrality.
+The objective is to distribute responsibilities where doing so can improve transparency, resilience, trust, and neutrality.
 
 22. Limitations and Risks
 
-CryptoLance does not claim that blockchain eliminates every risk.
+CryptoCoPact does not claim that blockchain eliminates every risk associated with global work and payments.
 
-Important limitations include:
+Important considerations include:
 
-Smart-contract risk
+Smart-Contract Risk
 
-Smart contracts may contain implementation vulnerabilities. Appropriate security review is therefore important before significant real-value deployment.
+Smart contracts may contain implementation vulnerabilities. Appropriate security review is important before significant real-value deployment.
 
-Backend risk
+Backend Risk
 
-The backend remains an important application authority and must be secured accordingly.
+The backend remains an important application component and must be secured accordingly.
 
-Key-management risk
+Key-Management Risk
 
-Any server-side signing infrastructure introduces operational security requirements.
+Server-side signing infrastructure introduces operational security requirements.
 
-Real-world evidence
+Real-World Evidence
 
-A blockchain cannot independently determine whether an off-chain service was completed correctly.
+A blockchain cannot independently determine whether an off-chain service was completed correctly. Evidence and human judgment may therefore be necessary.
 
-Human arbitration and evidence may therefore remain necessary.
+Regulatory Uncertainty
 
-Regulatory uncertainty
-
-Cross-border work, payments, arbitration, and blockchain services can be subject to different legal and regulatory frameworks.
+Cross-border work, payments, arbitration, and blockchain services may be subject to different legal and regulatory frameworks.
 
 Adoption
 
-Technology alone does not create a functioning marketplace. Employers and contractors must both participate for the ecosystem to become useful.
+Technology alone does not create a functioning marketplace. Employers and workers must both participate for the platform to provide practical value.
 
-CryptoLance therefore does not claim that technology alone solves every legal, economic, or social problem associated with international work.
+CryptoCoPact therefore does not claim that technology alone resolves every legal, economic, or social challenge associated with international work.
 
-23. What CryptoLance Does Not Claim
+23. What CryptoCoPact Does Not Claim
 
-CryptoLance does not claim that:
+CryptoCoPact does not claim that:
 
-blockchain eliminates trust;
+- Blockchain eliminates the need for trust.
+- Smart contracts can automatically understand every real-world work situation.
+- Decentralization makes conventional application infrastructure unnecessary.
+- The current testnet environment is already production-hardened.
+- Blockchain removes legal or regulatory requirements.
+- Every dispute can be resolved algorithmically.
+- A proprietary token is necessary for the platform to operate.
 
-smart contracts understand real-world work automatically;
-
-decentralization makes conventional infrastructure unnecessary;
-
-the current testnet system is already production-hardened;
-
-blockchain eliminates legal or regulatory requirements;
-
-every dispute can be resolved algorithmically;
-
-a proprietary token is required for the platform to operate.
-
-Instead, the project uses blockchain specifically where programmable settlement and independently verifiable financial state can provide practical value.
+Instead, the platform applies blockchain technology where programmable agreements and independently verifiable financial operations can provide practical value.
 
 24. Development Philosophy
 
-CryptoLance has been developed through incremental system-level validation.
+CryptoCoPact has been developed through an iterative engineering process.
 
-The approach is:
+Design → Build → Integrate → Test → Identify Issues → Improve → Retest
 
-Design → Build → Integrate → Test → Discover Failure → Correct → Retest
+Changes to one component can affect other parts of a blockchain-based application.
 
-This matters because changing one component of a blockchain application can affect other components.
+For example, a change to a contractual workflow may affect:
 
-For example, a change to a contract workflow may affect:
+- Frontend state.
+- Wallet interaction.
+- Backend operations.
+- Database records.
+- Dispute handling.
+- Financial settlement.
 
-frontend state;
+The development approach therefore prioritizes consistency across the complete system rather than simply adding features.
 
-wallet interaction;
+25. Development Roadmap
 
-backend state;
+Completed Development Stages
 
-database records;
+- Initial platform architecture.
+- Core frontend implementation.
+- Smart-contract development and integration.
+- Wallet interaction.
+- Project and agreement workflows.
+- Fund freezing and payment release.
+- Dispute and post-dispute mechanisms.
+- Backend development and integration.
+- Three successive public testnet development and testing phases.
 
-dispute logic;
+Current Stage — Phase 4
 
-settlement.
+- Significantly redesigned user interface.
+- Continued platform refinement.
+- Further integration and testing.
+- Preparation for the next public testing stage.
 
-The project therefore prioritizes system-level consistency over simply adding features as quickly as possible.
+Next Major Milestone — Mainnet Preparation
 
-25. Roadmap
+- Production smart-contract deployment.
+- Production backend and infrastructure.
+- TRON network-resource preparation.
+- Additional end-to-end validation.
+- Appropriate security review.
+- Controlled initial deployment.
 
-Phase I — Core Platform
+Long-Term Development
 
-Frontend
+Potential future directions include:
 
-Smart contracts
+- Expanded project categories.
+- Broader participation in dispute resolution.
+- Further reputation-system development.
+- Strategic integrations.
+- Additional contract types.
+- Potential multi-chain compatibility.
+- Progressive decentralization.
 
-Wallet integration
-
-Escrow
-
-Contract lifecycle
-
-Milestones
-
-Dispute resolution
-
-Reputation
-
-Status: substantially implemented and extensively tested on Shasta
-
-Phase II — Backend
-
-Authentication
-
-Persistent application data
-
-Projects
-
-Messaging
-
-Disputes
-
-Ratings
-
-Blockchain synchronization
-
-Administrative services
-
-Status: initial backend testing successfully completed; operational development continues
-
-Phase III — Security Hardening
-
-Authentication and authorization hardening
-
-Storage security
-
-Transaction controls
-
-Database hardening
-
-Infrastructure security
-
-Rate limiting
-
-Logging and monitoring
-
-Recovery and idempotency
-
-Key protection
-
-Appropriate independent security review
-
-Status: next major development stage
-
-Phase IV — Mainnet
-
-Production smart-contract deployment
-
-Production infrastructure
-
-TRON resource management
-
-End-to-end validation
-
-Controlled initial launch
-
-Status: planned
-
-Phase V — Ecosystem Growth
-
-Initial users
-
-Broader project categories
-
-Expanded arbitration capacity
-
-Reputation development
-
-Strategic integrations
-
-Community participation
-
-Status: future
-
-Phase VI — Long-Term Infrastructure
-
-Potential directions include:
-
-broader contract types;
-
-multi-chain compatibility;
-
-advanced reputation;
-
-AI-assisted workflows;
-
-progressive decentralization;
-
-larger professional and industrial project contracts.
-
-Status: long-term vision
+These are future development directions and should not be interpreted as currently implemented features.
 
 26. Long-Term Vision
 
-The deeper question behind CryptoLance is not:
+The deeper objective behind CryptoCoPact is not simply to build another freelance website.
 
-How do we build another freelance website?
+It is to make global project-based collaboration more accessible through a structured system for agreements, commitments, work, and payments.
 
-It is:
+Two parties should have the opportunity to establish a working relationship even when they are geographically separated or do not share the same traditional banking infrastructure.
 
-How can two parties who may not share geography, banking infrastructure, or an established relationship execute a project-based agreement with less dependence on centralized financial intermediaries?
-
-CryptoLance approaches this question through programmable contracts and settlement.
-
-The long-term model is:
+The platform approaches this objective through:
 
 Agreement
 
 ↓
 
-Funding
+Funding and Commitment
 
 ↓
 
-Performance
+Work Performance
 
 ↓
 
@@ -825,65 +612,49 @@ Dispute Resolution when necessary
 
 Settlement
 
-Freelancing is the first environment in which this model is being applied.
+Digital freelancing and physical work are two practical applications of this broader model.
 
-The broader objective is to develop infrastructure for global project-based economic collaboration.
+The long-term vision is to develop reliable infrastructure for global work and payment relationships.
+
+---
 
 Conclusion
 
-CryptoLance begins with a straightforward observation:
+CryptoCoPact began with a clear objective: to make global work and payments more accessible through blockchain-based contractual infrastructure.
 
-The ability to work across borders should not depend entirely on whether the participants have access to the same traditional financial infrastructure.
+What started as CryptoLance has progressed into a developed platform through successive stages of engineering, integration, and public testnet testing.
 
-The project combines blockchain and conventional application technology to address this problem.
+The platform combines conventional application technology with TRON-based smart contracts to support employer-worker agreements, fund freezing, payment release, and dispute resolution.
 
-Blockchain provides programmable contracts, escrow, wallet-based settlement, and independently verifiable financial transactions.
+Its scope includes both digital freelancing and physical and on-site work.
 
-The application layer provides authentication, communication, persistence, user experience, and the operational infrastructure required by a practical platform.
+Three public testnet development phases have been completed. Phase 4 is now under development, and the next major objective is preparing the complete platform for Mainnet deployment.
 
-CryptoLance is therefore being developed not simply as a freelance marketplace, but as an evolving blockchain-based contract infrastructure for global project work.
+CryptoCoPact is not merely a proposal or an early concept. It is an engineering project with substantial development and testing already completed, moving toward its next operational milestone.
 
-The first major development cycle has focused on building and extensively testing the core system on TRON Shasta.
+The vision is straightforward:
 
-The frontend and core blockchain workflows have been extensively validated.
+Make global work collaboration more accessible, and provide employers and workers with a more transparent, structured way to establish agreements and settle payments across borders.
 
-The initial backend testing has now also been completed successfully.
-
-The next objective is to strengthen the complete system for production conditions through security hardening, infrastructure preparation, and appropriate review before Mainnet deployment.
-
-The long-term vision is simple:
-
-Make global project collaboration more accessible, programmable, transparent, and independent of unnecessary geographic payment barriers.
+---
 
 Core Parameters
 
-ParameterCurrent DesignPrimary BlockchainTRONPrimary Payment AssetTRC20 USDTTest NetworkTRON ShastaWallet IntegrationTronLinkPlatform Fee5%Freelancer Performance Deposit5%Dispute Fee ≤ $500$10Dispute Fee $501–$10,0008%Dispute Fee $10,001–$50,0006%Dispute Fee $50,001–$100,0004%Dispute Fee > $100,0002%Proprietary Platform TokenNone 
+Parameter| Current Model
+Platform| CryptoCoPact
+Previous Name| CryptoLance
+Blockchain| TRON
+Payment Asset| TRC20 USDT
+Platform Token| None
+Main Service Areas| Digital Freelancing and Physical / On-site Work
+Employer Platform Fee| 5%
+Freelancer Platform Fee| 5%
+Freelancer Performance Deposit| 5%
+Development Status| Phase 4 in development
+Previous Testing| Three public testnet development phases
+Mainnet| Not yet deployed
+Website| https://cryptocopact.com
 
-Core Architectural Principles
-
-The frontend is not a trusted authority.
-
-The backend is the authoritative application layer.
-
-The blockchain is authoritative for blockchain-controlled financial state.
-
-Private signing credentials must never be exposed to the client.
-
-Client-side cached state must never be sufficient to authorize sensitive operations.
-
-Critical state transitions should be validated against the appropriate source of truth.
-
-Mainnet deployment is a security and infrastructure milestone, not merely a network switch.
-
-Blockchain should be used where it provides a meaningful advantage, not simply because it is available.
-
-Final Statement
-
-CryptoLance is being built around a simple proposition:
-
-Global project work should be able to operate through programmable trust and borderless settlement, rather than being limited by the financial infrastructure available to the participants.
-
-Its first implementation is freelance work.
-
-Its broader direction is global, blockchain-based contract execution infrastructure.
-
+Founder and Developer: Ali Kaharkaboodi
+Contact: ContactMyPlatform@proton.me
+GitHub: https://github.com/goldman0020/cryptolance-paper
