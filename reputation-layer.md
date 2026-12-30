@@ -1,196 +1,108 @@
-Engineering the CryptoLance Reputation Layer
+CryptoCoPact — Reputation and Rating System
 
-Designing an Automated, Event-Driven Rating System for a Decentralized Freelance Marketplace
+1. Overview
 
-One of the latest engineering milestones in CryptoLance has been the implementation of its automated reputation system.
+Reputation is an important part of the trust framework of CryptoCoPact, a work and payment platform operating on the TRON network.
 
-Although reputation systems are common across online marketplaces, implementing one inside a decentralized freelance platform presents a different set of engineering challenges.
+The rating system is designed to provide participants with reputation signals based on activity within the platform rather than relying on manually submitted ratings.
 
-The system cannot simply display a manually assigned score.
+Its purpose is to help employers and freelancers make more informed decisions when considering potential working relationships.
 
-It must continuously interpret platform activity, identify relevant events, determine the participants affected by each event, apply the appropriate weighting, prevent duplicate processing, maintain historical state, and finally translate the result into a clear user-facing representation.
+2. Automatic Rating Model
 
-This became a substantial engineering task because it had to be integrated into an already-developed platform containing nearly 20,000 lines of code.
+CryptoCoPact uses an automated rating model.
 
----
+Ratings are generated through platform logic rather than through a conventional review form in which users manually assign or modify stars.
 
-1. Event-Driven Reputation
+This approach is intended to maintain consistency and reduce opportunities for arbitrary rating manipulation.
 
-The core design principle is an event-driven reputation model.
+The rating system is integrated with the platform's operational workflows. Its behavior depends on the relevant platform activity and the applicable system rules.
 
-Instead of allowing the interface to directly determine a user's rating, the system observes meaningful platform events and translates them into reputation changes.
+3. Employer and Freelancer Ratings
 
-Conceptually, the process can be represented as:
+The current platform distinguishes between employer and freelancer reputation.
 
-Platform Event → Event Validation → Reputation Impact → State Update → Visual Representation
+Employer ratings
 
-The events themselves can have different effects.
+Employer ratings are displayed alongside the employer's published project advertisements.
 
-Examples include successful marketplace activity, successful project progression, contract-related milestones, disputes and arbitration outcomes, and repeated negative behavior.
+This allows freelancers to consider the employer's reputation when evaluating available work opportunities.
 
-This approach allows reputation to become a consequence of actual platform behavior rather than a manually manipulated profile attribute.
+Freelancer ratings
 
----
+Freelancer ratings are visible to employers after a freelancer initiates contact by sending a message.
 
-2. Weighted Reputation
+This approach keeps freelancer reputation information within the relevant employer–freelancer interaction rather than presenting it as a public advertising feature.
 
-Not all events have equal importance.
+At the current stage, freelancers do not publish their own advertisements on the platform.
 
-A major design requirement was therefore the ability to assign different weights to different events.
+4. Automated Processing
 
-Positive events contribute toward a user's positive reputation.
+The rating system is designed to operate through platform-controlled logic rather than manual star submissions.
 
-Negative events contribute weighted penalties.
+Its integration with the platform requires attention to several areas:
 
-The resulting reputation can be viewed conceptually as:
+- Recognition of relevant platform activity.
+- Consistency of rating updates.
+- Prevention of unintended duplicate processing.
+- Correct handling of different project and contract states.
+- Consistency between stored rating information and its presentation in the interface.
 
-Net Reputation = Positive Reputation − Weighted Negative Reputation
+These requirements are particularly important because reputation information must remain consistent with the broader workflow of the platform.
 
-The visible rating is then derived from the resulting balance.
+5. Relationship with Smart Contracts
 
-This model provides an important advantage over a simple transaction counter.
+CryptoCoPact uses smart contracts to handle defined financial operations, including fund freezing, release and contract-based execution following applicable dispute outcomes.
 
-A user with many minor successful actions but a serious negative event is not necessarily equivalent to a user with the same number of successful actions and no negative history.
+The reputation system is a separate platform component.
 
-Likewise, a user should have a path to improve their reputation through consistent successful activity.
+A distinction must therefore be maintained between financial execution by smart contracts, platform-level processing of activity, and any human involvement required in dispute assessment.
 
----
-
-3. Automatic Processing
-
-Another important requirement was automation.
-
-The rating system should not depend on a user remembering to submit a rating after every action.
-
-Instead, relevant platform events are detected automatically and processed by the reputation layer.
-
-This allows the reputation system to remain synchronized with the platform's operational state.
-
-The design also separates the major responsibilities of the system into independent logical layers:
-
-Event Detection
-
-Determines whether a relevant platform event has occurred.
-
-Reputation Calculation
-
-Determines the effect of the event on the user's reputation.
-
-State Maintenance
-
-Maintains the integrity and continuity of reputation data.
-
-Presentation
-
-Converts the resulting reputation state into the visual rating shown to the user.
-
-Keeping these responsibilities logically separated makes the system easier to test and extend.
-
----
-
-4. Duplicate Prevention
-
-One of the most important engineering requirements was preventing the same event from being processed more than once.
-
-In a system where application state can change asynchronously, simply detecting an event is not enough.
-
-The system must also determine whether that specific event has already been processed.
-
-The reputation architecture therefore incorporates event-level protection against duplicate processing.
-
-This is particularly important for operations involving transactions, asynchronous state changes, page refreshes or multiple execution paths.
-
-Without such protection, a single successful action could potentially produce multiple reputation changes.
-
----
-
-5. State Awareness
-
-Reputation events cannot always be interpreted independently.
-
-The same action can have a different meaning depending on the current state of a project.
-
-For example, a project associated with an active dispute should not necessarily be treated in the same way as an ordinary successfully completed project.
-
-Therefore, reputation processing includes state validation before applying certain events.
-
-This was one of the areas that required extensive testing during implementation.
-
-The objective was not merely to make individual events work, but to ensure that they behaved correctly throughout the complete project lifecycle.
-
----
+A reputation rating should not be interpreted as an independent security audit, a guarantee of future performance, or proof that every aspect of a user's conduct has been verified on-chain.
 
 6. Visual Representation
 
-The final reputation state is translated into a simple visual language.
+The platform uses a star-based visual representation to communicate reputation.
 
-Positive reputation is represented using golden stars.
+The current design distinguishes positive and negative reputation indicators through different star colors:
 
-Negative reputation is represented using blue stars.
+- Golden stars represent positive reputation.
+- Blue stars represent negative reputation.
 
-The system also supports weighted differences between positive and negative outcomes, allowing the visual result to reflect the underlying reputation balance rather than simply counting every event equally.
+The purpose is to make reputation information understandable without requiring users to interpret the underlying technical processes.
 
-This keeps the user interface simple while allowing the underlying reputation model to remain considerably more sophisticated.
+7. Testing and Validation
 
----
+The rating system has been developed and tested as part of the broader platform implementation.
 
-7. Testing Strategy
+Testing has focused on its integration with platform workflows and on maintaining consistency when relevant activities and project states change.
 
-Because the rating system interacts with multiple parts of the platform, testing focused on complete scenarios rather than isolated functions.
+As CryptoCoPact progresses through its testnet development stages, broader testing remains important.
 
-Examples included:
+Additional validation under varied usage conditions will help identify edge cases and improve reliability before mainnet deployment.
 
-- users beginning with an existing positive reputation,
-- successful creation and progression of projects,
-- multiple successful contract-related events,
-- combinations of positive and negative events,
-- dispute initiation,
-- different arbitration outcomes,
-- repeated negative actions,
-- and situations where multiple events could potentially be detected during the same workflow.
+8. Role in the CryptoCoPact Ecosystem
 
-The purpose was to verify not only the expected result, but also the absence of unintended side effects.
+Reputation is intended to complement the platform's work and payment infrastructure.
 
-During development, several integration issues were discovered and corrected.
+Employers need useful signals when considering freelancers, while freelancers also benefit from being able to assess the reputation of employers before entering into an agreement.
 
-Among the important areas addressed were preservation of existing reputation data, event-specific duplicate protection, correct handling of project states, execution ordering, and consistency between the underlying reputation state and its visual representation.
+Combined with wallet-based participation, mutual agreement, smart-contract-based fund handling and dispute procedures, the rating system contributes to a more structured environment for professional collaboration.
 
-Each correction was followed by additional testing.
+It does not replace due diligence, contractual obligations or dispute procedures. Instead, it provides an additional source of information to support decisions made by platform participants.
 
----
+9. Current Development Status
 
-8. Why This Matters for CryptoLance
+The reputation and rating functionality is part of the existing CryptoCoPact platform and has undergone development and testing during its testnet stages.
 
-The Rating System is not intended to be merely a cosmetic profile feature.
+CryptoCoPact is continuing its development toward Phase 4 and subsequent mainnet preparation.
 
-For a decentralized freelance marketplace, reputation can become an important part of the trust infrastructure.
-
-When participants cannot rely on a traditional centralized intermediary to manually evaluate every user, the platform needs mechanisms capable of turning historical behavior into useful signals.
-
-The CryptoLance reputation layer is designed around exactly this principle:
-
-reputation should emerge from verified platform behavior.
-
-This creates a foundation that can potentially be expanded as the platform evolves.
-
-New events can be introduced, additional weighting logic can be developed, and future reputation mechanisms can be built on top of the same general architecture.
+Further testing and refinement will remain part of that process. The current implementation should not be represented as independently audited or as having completed production-level validation.
 
 ---
 
-Current Status
+CryptoCoPact
+Work Without Borders. Connect Without Limits.
 
-The initial implementation and testing phase has now been successfully completed.
-
-The rating system has passed its initial scenario-based validation and its principal components are functioning together as intended.
-
-The next stage is broader production-oriented validation under increasingly diverse real-world conditions.
-
-The development of this system was a reminder of an important engineering principle:
-
-The difficulty of a feature is not always proportional to what users see.
-
-The final result may look like a handful of stars beside a user's profile.
-
-Behind those stars, however, is an event-processing, weighted reputation and state-management system that must remain reliable while interacting with the rest of the platform.
-
-For CryptoLance, that foundation is now in place.
+Website: https://cryptocopact.com
+GitHub: https://github.com/goldman0020/cryptolance-paper
